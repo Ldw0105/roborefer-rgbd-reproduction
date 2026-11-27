@@ -1,0 +1,159 @@
+{
+  "sft_revision": "5838509249e43bc135ce55d05eace34edd2ffaf4",
+  "R05": {
+    "sha256": "dacf7fa59d036a5751806dc5d71c7de35c873c02d27f35a5268cdfa868d2d283",
+    "original_reloaded_relative_path": "depth_projector/model.safetensors"
+  },
+  "R06": {
+    "sha256": "cbaeb7d5f7fc4e2b15164988e5c61ab250e4fc13b105cf4c836f6c2542442724",
+    "candidates": {
+      "lr5e-5-s50": {
+        "attempt": "lr5e-5-s50-resume28",
+        "learning_rate": 5e-05,
+        "optimizer_steps": 50,
+        "training_microbatches": 200,
+        "validation": [
+          {
+            "step": 0,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17043580513563938,
+            "elapsed_s": 129.791629591
+          },
+          {
+            "step": 25,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.1694991542317439,
+            "elapsed_s": 153.79980821799995
+          },
+          {
+            "step": 50,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17128439879161306,
+            "elapsed_s": 189.71472764099997
+          }
+        ],
+        "changed_projector_values": 6974402,
+        "trainable_numel": 43533696,
+        "frozen_tensors": 1222,
+        "peak_cuda_allocated_gib": 6.5552520751953125,
+        "peak_cuda_reserved_gib": 10.30859375,
+        "projector_sha256": "cbaeb7d5f7fc4e2b15164988e5c61ab250e4fc13b105cf4c836f6c2542442724"
+      },
+      "lr2p5e-5-s75": {
+        "attempt": "lr2p5e-5-s75",
+        "learning_rate": 2.5e-05,
+        "optimizer_steps": 75,
+        "training_microbatches": 300,
+        "validation": [
+          {
+            "step": 0,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17043580513563938,
+            "elapsed_s": 56.66011872900003
+          },
+          {
+            "step": 37,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.1709641408524476,
+            "elapsed_s": 181.62817226399966
+          },
+          {
+            "step": 75,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17144668044056743,
+            "elapsed_s": 182.05898377099993
+          }
+        ],
+        "changed_projector_values": 3231830,
+        "trainable_numel": 43533696,
+        "frozen_tensors": 1222,
+        "peak_cuda_allocated_gib": 6.555569171905518,
+        "peak_cuda_reserved_gib": 10.78515625,
+        "projector_sha256": "7122738bb0ab828296e7c51ef30867524624baf55d431354271cffcc405c943b"
+      }
+    }
+  },
+  "R07": {
+    "matched_train_order": true,
+    "arms": {
+      "clean-trained": {
+        "attempt": "clean-01",
+        "model_repo": "Zhoues/RoboRefer-2B-SFT",
+        "base_revision": "5838509249e43bc135ce55d05eace34edd2ffaf4",
+        "optimizer_steps": 50,
+        "training_microbatches": 200,
+        "perturbed_microbatches": 0,
+        "validation": [
+          {
+            "step": 0,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17043580513563938,
+            "elapsed_s": 59.085374675
+          },
+          {
+            "step": 25,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17087961855577305,
+            "elapsed_s": 188.36240348800004
+          },
+          {
+            "step": 50,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17047342003206722,
+            "elapsed_s": 213.71571760200004
+          }
+        ],
+        "changed_projector_values": 6971664,
+        "peak_cuda_allocated_gib": 6.555569171905518,
+        "peak_cuda_reserved_gib": 10.787109375,
+        "projector_sha256": "4e24e870711965f411459410f931cc3e9b729b44c1a03ee5d4d5db7293cb5881",
+        "projector": "checkpoints/clean-trained/depth_projector/model.safetensors"
+      },
+      "noise-trained": {
+        "attempt": "noise-01",
+        "model_repo": "Zhoues/RoboRefer-2B-SFT",
+        "base_revision": "5838509249e43bc135ce55d05eace34edd2ffaf4",
+        "optimizer_steps": 50,
+        "training_microbatches": 200,
+        "perturbed_microbatches": 96,
+        "validation": [
+          {
+            "step": 0,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17043580513563938,
+            "elapsed_s": 57.73298068999975
+          },
+          {
+            "step": 25,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17016892522224225,
+            "elapsed_s": 186.1917347650001
+          },
+          {
+            "step": 50,
+            "samples": 64,
+            "target_tokens": 960,
+            "nll": 0.17101467889733613,
+            "elapsed_s": 208.35286396799984
+          }
+        ],
+        "changed_projector_values": 7057151,
+        "peak_cuda_allocated_gib": 6.555569171905518,
+        "peak_cuda_reserved_gib": 10.787109375,
+        "projector_sha256": "eb33ca18da51a6b4453557f87eedc00bde0ad17ace185dbdc4bd6ab04cba79d7",
+        "projector": "checkpoints/noise-trained/depth_projector/model.safetensors"
+      }
+    }
+  }
+}

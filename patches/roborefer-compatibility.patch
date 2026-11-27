@@ -1,0 +1,250 @@
+diff --git a/llava/data/datasets_mixture.py b/llava/data/datasets_mixture.py
+index 88db39f..ffabe0b 100755
+--- a/llava/data/datasets_mixture.py
++++ b/llava/data/datasets_mixture.py
+@@ -57,125 +57,125 @@ def add_dataset(dataset):
+ def register_datasets_mixtures():
+ 
+     ### OpenImage (2D Dataset)
+-    2D_choice_qa = Dataset(
++    dataset_2D_choice_qa = Dataset(
+         dataset_name="2D_choice_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/2D/choice_qa.json",
+         image_path="./RefSpatial/2D/image",
+         depth_path="./RefSpatial/2D/depth"
+     )
+-    add_dataset(2D_choice_qa)
++    add_dataset(dataset_2D_choice_qa)
+ 
+-    2D_choice_qa_RGB = Dataset(
++    dataset_2D_choice_qa_RGB = Dataset(
+         dataset_name="2D_choice_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/2D/choice_qa.json",
+         image_path="./RefSpatial/2D/image"
+     )
+-    add_dataset(2D_choice_qa_RGB)
++    add_dataset(dataset_2D_choice_qa_RGB)
+ 
+-    2D_reasoning_template_qa = Dataset(
++    dataset_2D_reasoning_template_qa = Dataset(
+         dataset_name="2D_reasoning_template_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/2D/reasoning_template_qa.json",
+         image_path="./RefSpatial/2D/image",
+         depth_path="./RefSpatial/2D/depth"
+     )
+-    add_dataset(2D_reasoning_template_qa)
++    add_dataset(dataset_2D_reasoning_template_qa)
+ 
+-    2D_reasoning_template_qa_RGB = Dataset(
++    dataset_2D_reasoning_template_qa_RGB = Dataset(
+         dataset_name="2D_reasoning_template_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/2D/reasoning_template_qa.json",
+         image_path="./RefSpatial/2D/image"
+     )
+-    add_dataset(2D_reasoning_template_qa_RGB)
++    add_dataset(dataset_2D_reasoning_template_qa_RGB)
+ 
+     ### CA-1M (3D Dataset)
+-    3D_choice_qa = Dataset(
++    dataset_3D_choice_qa = Dataset(
+         dataset_name="3D_choice_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/choice_qa.json",
+         image_path="./RefSpatial/3D/image",
+         depth_path="./RefSpatial/3D/depth"
+     )
+-    add_dataset(3D_choice_qa)
++    add_dataset(dataset_3D_choice_qa)
+ 
+-    3D_choice_qa_RGB = Dataset(
++    dataset_3D_choice_qa_RGB = Dataset(
+         dataset_name="3D_choice_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/choice_qa.json",
+         image_path="./RefSpatial/3D/image"
+     )
+-    add_dataset(3D_choice_qa_RGB)
++    add_dataset(dataset_3D_choice_qa_RGB)
+ 
+-    3D_reasoning_template_qa = Dataset(
++    dataset_3D_reasoning_template_qa = Dataset(
+         dataset_name="3D_reasoning_template_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/reasoning_template_qa.json",
+         image_path="./RefSpatial/3D/image",
+         depth_path="./RefSpatial/3D/depth"
+     )
+-    add_dataset(3D_reasoning_template_qa)
++    add_dataset(dataset_3D_reasoning_template_qa)
+ 
+-    3D_reasoning_template_qa_RGB = Dataset(
++    dataset_3D_reasoning_template_qa_RGB = Dataset(
+         dataset_name="3D_reasoning_template_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/reasoning_template_qa.json",
+         image_path="./RefSpatial/3D/image"
+     )
+-    add_dataset(3D_reasoning_template_qa_RGB)
++    add_dataset(dataset_3D_reasoning_template_qa_RGB)
+ 
+-    3D_vacant_qa = Dataset(
++    dataset_3D_vacant_qa = Dataset(
+         dataset_name="3D_vacant_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/vacant_qa.json",
+         image_path="./RefSpatial/3D/image",
+         depth_path="./RefSpatial/3D/depth"
+     )
+-    add_dataset(3D_vacant_qa)
++    add_dataset(dataset_3D_vacant_qa)
+ 
+-    3D_vacant_qa_RGB = Dataset(
++    dataset_3D_vacant_qa_RGB = Dataset(
+         dataset_name="3D_vacant_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/vacant_qa.json",
+         image_path="./RefSpatial/3D/image"
+     )
+-    add_dataset(3D_vacant_qa_RGB)
++    add_dataset(dataset_3D_vacant_qa_RGB)
+ 
+-    3D_multi_view_qa = Dataset(
++    dataset_3D_multi_view_qa = Dataset(
+         dataset_name="3D_multi_view_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/multi_view_qa.json",
+         image_path="./RefSpatial/3D/image_multi_view",
+         depth_path="./RefSpatial/3D/depth_multi_view"
+     )
+-    add_dataset(3D_multi_view_qa)
++    add_dataset(dataset_3D_multi_view_qa)
+ 
+-    3D_multi_view_qa_RGB = Dataset(
++    dataset_3D_multi_view_qa_RGB = Dataset(
+         dataset_name="3D_multi_view_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/multi_view_qa.json",
+         image_path="./RefSpatial/3D/image_multi_view"
+     )
+-    add_dataset(3D_multi_view_qa_RGB)
++    add_dataset(dataset_3D_multi_view_qa_RGB)
+ 
+-    3D_visual_choice_qa = Dataset(
++    dataset_3D_visual_choice_qa = Dataset(
+         dataset_name="3D_visual_choice_qa",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/visual_choice_qa.json",
+         image_path="./RefSpatial/3D/image_visual_choice",
+         depth_path="./RefSpatial/3D/depth"
+     )
+-    add_dataset(3D_visual_choice_qa)
++    add_dataset(dataset_3D_visual_choice_qa)
+ 
+-    3D_visual_choice_qa_RGB = Dataset(
++    dataset_3D_visual_choice_qa_RGB = Dataset(
+         dataset_name="3D_visual_choice_qa_RGB",
+         dataset_type="spatialdataset",
+         data_path="./RefSpatial/3D/visual_choice_qa.json",
+         image_path="./RefSpatial/3D/image_visual_choice"
+     )
+-    add_dataset(3D_visual_choice_qa_RGB)
++    add_dataset(dataset_3D_visual_choice_qa_RGB)
+ 
+     ### Simulator (Simulator Dataset)
+     simulation_dataset = Dataset(
+diff --git a/llava/train/sequence_parallel/globals.py b/llava/train/sequence_parallel/globals.py
+index 9854cf9..a621e27 100755
+--- a/llava/train/sequence_parallel/globals.py
++++ b/llava/train/sequence_parallel/globals.py
+@@ -19,7 +19,6 @@
+ 
+ import os
+ 
+-import deepspeed.comm as dist
+ import torch
+ 
+ 
+@@ -44,6 +43,8 @@ class ProcessGroupManager(Singleton):
+ 
+     def __init__(self, ulysses_degree, ring_degree, dp_degree, use_ulysses_low, ring_type):
+         if not hasattr(self, "__initialized"):
++            import deepspeed.comm as dist
++
+             super().__init__()
+             self.ulysses_degree = ulysses_degree
+             self.ring_type = ring_type
+@@ -158,6 +159,8 @@ def set_pg_manager(sp_degree, sp_ring_degree=1, use_ulysses_low=True, ring_type=
+     sp_degree = sp_ring_degree x sp_ulysses_degree
+     """
+ 
++    import deepspeed.comm as dist
++
+     # first check torch distributed group init and set device accordingly;
+     # (DL) TODO: Whether this can be skipped in DeepSpeed.
+     if dist.is_initialized():
+diff --git a/llava/trl/trainer/dpo_trainer.py b/llava/trl/trainer/dpo_trainer.py
+index bd46fc1..181532a 100644
+--- a/llava/trl/trainer/dpo_trainer.py
++++ b/llava/trl/trainer/dpo_trainer.py
+@@ -26,7 +26,7 @@ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+ from accelerate import PartialState
+-from accelerate.utils import is_deepspeed_available, tqdm
++from accelerate.utils import tqdm
+ from datasets import Dataset
+ from torch.utils.data import DataLoader
+ from transformers import (
+@@ -57,8 +57,6 @@ if is_peft_available():
+ if is_wandb_available():
+     import wandb
+ 
+-if is_deepspeed_available():
+-    import deepspeed
+ 
+ 
+ class DPOTrainer(Trainer):
+@@ -418,6 +416,8 @@ class DPOTrainer(Trainer):
+                 self.ref_model = self.accelerator.prepare_model(self.ref_model, evaluation_mode=True)
+ 
+     def _prepare_deepspeed(self, model: PreTrainedModelWrapper):
++        import deepspeed
++
+         # Adapted from accelerate: https://github.com/huggingface/accelerate/blob/739b135f8367becb67ffaada12fe76e3aa60fefd/src/accelerate/accelerator.py#L1473
+         deepspeed_plugin = self.accelerator.state.deepspeed_plugin
+         config_kwargs = deepcopy(deepspeed_plugin.deepspeed_config)
+diff --git a/llava/trl/trainer/ppo_trainer.py b/llava/trl/trainer/ppo_trainer.py
+index fb17b34..0b42535 100644
+--- a/llava/trl/trainer/ppo_trainer.py
++++ b/llava/trl/trainer/ppo_trainer.py
+@@ -25,7 +25,7 @@ import numpy as np
+ import torch
+ import torch.nn.functional as F
+ from accelerate import Accelerator
+-from accelerate.utils import ProjectConfiguration, gather_object, is_deepspeed_available
++from accelerate.utils import ProjectConfiguration, gather_object
+ from datasets import Dataset
+ from huggingface_hub import whoami
+ from packaging import version
+@@ -56,8 +56,6 @@ from ..import_utils import is_npu_available, is_torch_greater_2_0, is_xpu_availa
+ from ..models import SUPPORTED_ARCHITECTURES, PreTrainedModelWrapper, create_reference_model
+ from . import AdaptiveKLController, BaseTrainer, FixedKLController, PPOConfig, RunningMoments
+ 
+-if is_deepspeed_available():
+-    import deepspeed
+ 
+ MODEL_CARD_TEMPLATE = """---
+ license: apache-2.0
+@@ -1424,6 +1422,8 @@ class PPOTrainer(BaseTrainer):
+         print(text)
+ 
+     def _prepare_deepspeed(self, model: PreTrainedModelWrapper):
++        import deepspeed
++
+         # Adapted from accelerate: https://github.com/huggingface/accelerate/blob/739b135f8367becb67ffaada12fe76e3aa60fefd/src/accelerate/accelerator.py#L1473
+         deepspeed_plugin = self.accelerator.state.deepspeed_plugin
+         config_kwargs = deepspeed_plugin.deepspeed_config

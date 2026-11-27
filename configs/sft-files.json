@@ -1,0 +1,138 @@
+{
+  "repo": "Zhoues/RoboRefer-2B-SFT",
+  "revision": "5838509249e43bc135ce55d05eace34edd2ffaf4",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1574,
+      "git_blob": "fad4c2c597f270fb1462505ffe32c51167e448e2",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 2806,
+      "git_blob": "1bc490158e6dd190aa54916765a1b77e6acc1e58",
+      "sha256": null
+    },
+    {
+      "path": "config.json",
+      "bytes": 14154,
+      "git_blob": "23efd653328c13ebc8db8b5032e5736e3c307db8",
+      "sha256": null
+    },
+    {
+      "path": "depth_projector/config.json",
+      "bytes": 350,
+      "git_blob": "c3bb97d85d95ad7b504d1fbc7c3dc07a8482a671",
+      "sha256": null
+    },
+    {
+      "path": "depth_projector/model.safetensors",
+      "bytes": 87068272,
+      "git_blob": "0afef7973a93cfeb5536c8848da7e148be07ac04",
+      "sha256": "077b99b727dfd07aaf60280baaad16be7560c71c05f0811b58bd5b593aca73d3"
+    },
+    {
+      "path": "depth_tower/config.json",
+      "bytes": 683,
+      "git_blob": "ad55f3b1f9b1eaf5657cd5c14d2d444550902575",
+      "sha256": null
+    },
+    {
+      "path": "depth_tower/model.safetensors",
+      "bytes": 826707904,
+      "git_blob": "95d0180e6027fd0657263cace67d2c56255872bf",
+      "sha256": "640aecc60714538d98ecc6ab817454446075b11c86915d836d0e50e7d5cff6a2"
+    },
+    {
+      "path": "depth_tower/preprocessor_config.json",
+      "bytes": 394,
+      "git_blob": "257ec204f958df5a24c33a9c5e4d3035b88ca1e3",
+      "sha256": null
+    },
+    {
+      "path": "llm/added_tokens.json",
+      "bytes": 215,
+      "git_blob": "8f7fdf50016b0fad5e3b9b9c2dbe985553da2865",
+      "sha256": null
+    },
+    {
+      "path": "llm/config.json",
+      "bytes": 923,
+      "git_blob": "6560c3b974710e541cd51746d278509d727f431c",
+      "sha256": null
+    },
+    {
+      "path": "llm/generation_config.json",
+      "bytes": 242,
+      "git_blob": "5df76225f4dd4775813b505f9071b6713d8a1e2e",
+      "sha256": null
+    },
+    {
+      "path": "llm/merges.txt",
+      "bytes": 1671853,
+      "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "sha256": null
+    },
+    {
+      "path": "llm/model.safetensors",
+      "bytes": 3086594696,
+      "git_blob": "9dc3d579d16e2629bc6df7679a494101ffc45ab0",
+      "sha256": "0bfb140450d88d5698d7af3ae8c87af7d7d356fdefe94d66a5ff5b319218071d"
+    },
+    {
+      "path": "llm/special_tokens_map.json",
+      "bytes": 497,
+      "git_blob": "801dfede12e985f62680ec9f2b24a092b23698e2",
+      "sha256": null
+    },
+    {
+      "path": "llm/tokenizer.json",
+      "bytes": 11419373,
+      "git_blob": "923a5ccf079fac8a56aaafb165da2350de7b31e3",
+      "sha256": "c2e99f750957188ad0c9c3cd55d518b66c1527f44853aad1f5ec04f127681512"
+    },
+    {
+      "path": "llm/tokenizer_config.json",
+      "bytes": 2448,
+      "git_blob": "5c7551a2b9273e0f962680875924f4efacbf656a",
+      "sha256": null
+    },
+    {
+      "path": "llm/vocab.json",
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "sha256": null
+    },
+    {
+      "path": "mm_projector/config.json",
+      "bytes": 347,
+      "git_blob": "0c323e62ae8d02f8ff282f0e7c4822b13cdea892",
+      "sha256": null
+    },
+    {
+      "path": "mm_projector/model.safetensors",
+      "bytes": 87068272,
+      "git_blob": "ab2af7f7e3b0291db57ab145cf68bf5581c74c9b",
+      "sha256": "0c84546f1ff8591f43cc2862dd80837d90c83e2c4f2e9cce9f5f951793433f13"
+    },
+    {
+      "path": "vision_tower/config.json",
+      "bytes": 684,
+      "git_blob": "9a1f141004efe3a4aae9960c0ae938ff87d69b1b",
+      "sha256": null
+    },
+    {
+      "path": "vision_tower/model.safetensors",
+      "bytes": 826707904,
+      "git_blob": "681ef26671971d523e827772d6a09307d35224cf",
+      "sha256": "86c782eccce96224a8e0402a3676bb1dbc3d77b279b3c5392b96e99fe008443d"
+    },
+    {
+      "path": "vision_tower/preprocessor_config.json",
+      "bytes": 394,
+      "git_blob": "257ec204f958df5a24c33a9c5e4d3035b88ca1e3",
+      "sha256": null
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "run": "R06",
+  "source_commit": "d97a995ad28376720a4c8beb64915c58ed16c844",
+  "model_repo": "Zhoues/RoboRefer-2B-SFT",
+  "model_revision": "5838509249e43bc135ce55d05eace34edd2ffaf4",
+  "simulator_revision": "519a6fd43aee2d0ed1366776e50f9456d212f94f",
+  "split_counts": {
+    "train": 336,
+    "validation": 64
+  },
+  "grouping_field": "image_id",
+  "seed": 42,
+  "training_cli": {
+    "chat_template": "qwen2",
+    "data_mixture": "sim_align_train",
+    "vision_tower": "Efficient-Large-Model/paligemma-siglip-so400m-patch14-448",
+    "depth_tower": "Efficient-Large-Model/paligemma-siglip-so400m-patch14-448",
+    "mm_vision_select_feature": "cls_patch",
+    "mm_vision_select_layer": -2,
+    "mm_projector": "mlp_downsample_3x3_fix",
+    "depth_projector": "mlp_downsample_3x3_fix",
+    "enable_depth": true,
+    "use_depth_tower": true,
+    "tune_vision_tower": false,
+    "tune_mm_projector": false,
+    "tune_language_model": false,
+    "tune_depth_tower": false,
+    "tune_depth_projector": true,
+    "mm_use_im_start_end": false,
+    "mm_use_im_patch_token": false,
+    "image_aspect_ratio": "dynamic",
+    "max_tiles": 2,
+    "model_max_length": 2048,
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "dataloader_num_workers": 0,
+    "logging_steps": 1,
+    "optim": "adamw_torch",
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "warmup_ratio": 0.03,
+    "lr_scheduler_type": "cosine",
+    "eval_strategy": "no",
+    "save_strategy": "no",
+    "save_safetensors": true,
+    "report_to": "none",
+    "seed": 42,
+    "logging_nan_inf_filter": false
+  },
+  "training_candidates": {
+    "lr5e-5-s50": {
+      "learning_rate": 5e-05,
+      "max_steps": 50,
+      "validation_steps": [
+        0,
+        25,
+        50
+      ]
+    },
+    "lr2p5e-5-s75": {
+      "learning_rate": 2.5e-05,
+      "max_steps": 75,
+      "validation_steps": [
+        0,
+        37,
+        75
+      ]
+    }
+  },
+  "selection": "Choose the lowest held-out, target-token-weighted NLL at the candidate's final scheduled step. If the difference is at most 1e-9, prefer fewer steps, then the lower learning rate. Evaluate only the selected candidate on RefSpatial-Bench."
+}

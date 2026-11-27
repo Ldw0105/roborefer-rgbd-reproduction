@@ -1,0 +1,54 @@
+{
+  "optimizer_steps": 5,
+  "training_microbatches": 20,
+  "steps": [
+    {
+      "step": 1,
+      "lr_used": 0.0,
+      "projector_grad_norm_after_clip": 1.0012220622553318,
+      "microbatches": 4,
+      "loss": 0.1163,
+      "grad_norm": 2.671875,
+      "elapsed_s": 14.687243707999983
+    },
+    {
+      "step": 2,
+      "lr_used": 0.0001,
+      "projector_grad_norm_after_clip": 1.003007469712378,
+      "microbatches": 8,
+      "loss": 0.0954,
+      "grad_norm": 2.328125,
+      "elapsed_s": 20.243173157
+    },
+    {
+      "step": 3,
+      "lr_used": 8.535533905932738e-05,
+      "projector_grad_norm_after_clip": 0.9968554084014639,
+      "microbatches": 12,
+      "loss": 0.1541,
+      "grad_norm": 2.34375,
+      "elapsed_s": 25.68935866199996
+    },
+    {
+      "step": 4,
+      "lr_used": 5e-05,
+      "projector_grad_norm_after_clip": 1.0007546690623235,
+      "microbatches": 16,
+      "loss": 0.1264,
+      "grad_norm": 2.6875,
+      "elapsed_s": 31.033900768999956
+    },
+    {
+      "step": 5,
+      "lr_used": 1.4644660940672627e-05,
+      "projector_grad_norm_after_clip": 1.0024471051898398,
+      "microbatches": 20,
+      "loss": 0.1812,
+      "grad_norm": 3.0625,
+      "elapsed_s": 36.422174068000004
+    }
+  ],
+  "trainable_numel": 43533696,
+  "changed_projector_values": 13411729,
+  "peak_cuda_allocated_gib": 6.535000801086426
+}

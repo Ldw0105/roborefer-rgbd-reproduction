@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/Zhoues/RoboRefer.git",
+  "commit": "d97a995ad28376720a4c8beb64915c58ed16c844",
+  "scorer": "Evaluation/summarize_acc.py",
+  "scorer_sha256": "7757ffc197c73fab9e5d5a8d47568cf00bc30c0a094c5ce9550db1beca5c50cd",
+  "git_dependencies": {
+    "s2wrapper": [
+      "https://github.com/bfshi/scaling_on_scales.git",
+      "9c008a37540e761f53574b488979db6e49a64312"
+    ],
+    "CLIP": [
+      "https://github.com/openai/CLIP.git",
+      "dcba3cb2e2827b402d2701e7e1c7d9fed8a20ef1"
+    ],
+    "lighteval": [
+      "https://github.com/huggingface/lighteval.git",
+      "4f381b352c0e467b5870a97d41cb66b487a2c503"
+    ]
+  }
+}

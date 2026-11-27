@@ -1,0 +1,24 @@
+{
+  "repo": "JingkunAn/RefSpatial",
+  "revision": "519a6fd43aee2d0ed1366776e50f9456d212f94f",
+  "files": [
+    {
+      "path": "Simulator/depth/depth.tar.gz",
+      "size_bytes": 1743395461,
+      "git_blob": "0c1ffc4167f5c767d6c681ad088a4aca8f7435d2",
+      "sha256": "4ac7bd66bcf5ee11ccf835a48f8438996179150be82ed07d594ad24f0e4b710c"
+    },
+    {
+      "path": "Simulator/image/image.tar.gz",
+      "size_bytes": 3935396769,
+      "git_blob": "243f10fa27cca5a94a11b611e55826c78e43bbe7",
+      "sha256": "2efed7f6d65703e07b8259dc08c232d2bad8ff58fb9208b1a126e9bae211e29d"
+    },
+    {
+      "path": "Simulator/metadata.json",
+      "size_bytes": 2293832772,
+      "git_blob": "4400e29e076c9bc195b21fe9c70e530f23065ec2",
+      "sha256": "9d29dc07901e30e1eea409e981550f70e09f0944fbd260e9dc31f5b14551872a"
+    }
+  ]
+}

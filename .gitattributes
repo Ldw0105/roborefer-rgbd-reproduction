@@ -1,0 +1,3 @@
+* text=auto eol=lf
+results/predictions/**/*.jsonl -text
+patches/*.patch -whitespace

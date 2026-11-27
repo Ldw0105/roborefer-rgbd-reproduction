@@ -1,0 +1,5 @@
+{"question_id": 0, "rgb_path": "image/0.png", "mask_path": "mask/0.png", "category": "location", "step": 1, "text": "[(0.999, 0.000)]", "latency_s": 3.9595929729998716}
+{"question_id": 1, "rgb_path": "image/1.png", "mask_path": "mask/1.png", "category": "location", "step": 1, "text": "[(0.748, 0.180)]", "latency_s": 2.7352454050001143}
+{"question_id": 2, "rgb_path": "image/2.png", "mask_path": "mask/2.png", "category": "location", "step": 1, "text": "[(0.812, 0.122)]", "latency_s": 2.341018348000034}
+{"question_id": 3, "rgb_path": "image/3.png", "mask_path": "mask/3.png", "category": "location", "step": 1, "text": "[(0.188, 0.244)]", "latency_s": 2.440222826999616}
+{"question_id": 4, "rgb_path": "image/4.png", "mask_path": "mask/4.png", "category": "location", "step": 2, "text": "[(0.685, 0.481)]", "latency_s": 2.664469736999763}

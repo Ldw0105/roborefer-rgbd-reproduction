@@ -1,0 +1,3907 @@
+{
+  "configuration": {
+    "dataset_revision": "5cb4c34a36c09962442fc5b76e2e462b75008329",
+    "source_commit": "d97a995ad28376720a4c8beb64915c58ed16c844",
+    "checkpoint": {
+      "repo": "depth-anything/Depth-Anything-V2-Large",
+      "revision": "cbbb86a30ce19b5684b7a05155dc7e6cbc7685b9",
+      "filename": "depth_anything_v2_vitl.pth",
+      "size_bytes": 1341395338,
+      "sha256": "a7ea19fa0ed99244e67b624c72b8580b7e9553043245905be58796a608eb9345"
+    },
+    "encoder": "vitl",
+    "input_size": 518,
+    "inference_dtype": "float32",
+    "normalization": "per-image min-max to uint8; grayscale repeated in three channels; zero for constant relative depth",
+    "unique_rgb_content_count": 97
+  },
+  "tasks": {
+    "Location": [
+      {
+        "question_id": 0,
+        "rgb_path": "Location/image/0.png",
+        "depth_path": "Location/0.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "93cba22162b77b3f7532b979e377107dde90afd5572ae52ea2fa6efc1e36e474",
+        "constant": false,
+        "min_relative": 25.83681869506836,
+        "max_relative": 366.3215026855469,
+        "depth_sha256": "1b98e7128005438975012f98c4b15fbf90a093d058466904f024c261b22d22ed"
+      },
+      {
+        "question_id": 1,
+        "rgb_path": "Location/image/1.png",
+        "depth_path": "Location/1.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "93cba22162b77b3f7532b979e377107dde90afd5572ae52ea2fa6efc1e36e474",
+        "constant": false,
+        "min_relative": 25.83681869506836,
+        "max_relative": 366.3215026855469,
+        "depth_sha256": "1b98e7128005438975012f98c4b15fbf90a093d058466904f024c261b22d22ed"
+      },
+      {
+        "question_id": 2,
+        "rgb_path": "Location/image/2.png",
+        "depth_path": "Location/2.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "b9a39283f37a7e6594b5390c4533bb7651d47dd48c52c3c9968ad42e8f66ef4f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 562.0227661132812,
+        "depth_sha256": "420ed735dc8af57a396a29881a1c6b08717233b7b666d8eecfb158785b609a88"
+      },
+      {
+        "question_id": 3,
+        "rgb_path": "Location/image/3.png",
+        "depth_path": "Location/3.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "b9a39283f37a7e6594b5390c4533bb7651d47dd48c52c3c9968ad42e8f66ef4f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 562.0227661132812,
+        "depth_sha256": "420ed735dc8af57a396a29881a1c6b08717233b7b666d8eecfb158785b609a88"
+      },
+      {
+        "question_id": 4,
+        "rgb_path": "Location/image/4.png",
+        "depth_path": "Location/4.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4d8dd4ffc182e07723a6bc759f52d3cf5a39a848ec3e3a6fd5303bfbfc14ed20",
+        "constant": false,
+        "min_relative": 5.684073448181152,
+        "max_relative": 439.1312255859375,
+        "depth_sha256": "a1c57d116278e6fdf9f1a0f2cc28c285ceb4573c7840326a53246003da101078"
+      },
+      {
+        "question_id": 5,
+        "rgb_path": "Location/image/5.png",
+        "depth_path": "Location/5.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4d8dd4ffc182e07723a6bc759f52d3cf5a39a848ec3e3a6fd5303bfbfc14ed20",
+        "constant": false,
+        "min_relative": 5.684073448181152,
+        "max_relative": 439.1312255859375,
+        "depth_sha256": "a1c57d116278e6fdf9f1a0f2cc28c285ceb4573c7840326a53246003da101078"
+      },
+      {
+        "question_id": 6,
+        "rgb_path": "Location/image/6.png",
+        "depth_path": "Location/6.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4d8dd4ffc182e07723a6bc759f52d3cf5a39a848ec3e3a6fd5303bfbfc14ed20",
+        "constant": false,
+        "min_relative": 5.684073448181152,
+        "max_relative": 439.1312255859375,
+        "depth_sha256": "a1c57d116278e6fdf9f1a0f2cc28c285ceb4573c7840326a53246003da101078"
+      },
+      {
+        "question_id": 7,
+        "rgb_path": "Location/image/7.png",
+        "depth_path": "Location/7.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "8bd8cd3fca95b25925709eca747cd2cf6ba706bade8252e5f7afc7a56c0f42c8",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 604.4590454101562,
+        "depth_sha256": "8bddd21061f055309f3bd239142a7e2134be91adff479b5cf729769c2919c2af"
+      },
+      {
+        "question_id": 8,
+        "rgb_path": "Location/image/8.png",
+        "depth_path": "Location/8.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "00719d83b8644403bd214dfd44c48a56e4c86971dc013ab0bd32964b2e4083e1",
+        "constant": false,
+        "min_relative": 7.998953819274902,
+        "max_relative": 465.8320007324219,
+        "depth_sha256": "1a8b6cf91cc7134a2550913535279b66c7fbf44086afbfa45c07de1eea42ef8d"
+      },
+      {
+        "question_id": 9,
+        "rgb_path": "Location/image/9.png",
+        "depth_path": "Location/9.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "00719d83b8644403bd214dfd44c48a56e4c86971dc013ab0bd32964b2e4083e1",
+        "constant": false,
+        "min_relative": 7.998953819274902,
+        "max_relative": 465.8320007324219,
+        "depth_sha256": "1a8b6cf91cc7134a2550913535279b66c7fbf44086afbfa45c07de1eea42ef8d"
+      },
+      {
+        "question_id": 10,
+        "rgb_path": "Location/image/10.png",
+        "depth_path": "Location/10.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d7dc1ff59a02c6a758d4ac51f8e109e19b18c30f45075f633748114b3e15190f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 542.18798828125,
+        "depth_sha256": "808a2b1d1db78b7d09a857b22e83fa542e020455939ca3abaa28e580166ecf2d"
+      },
+      {
+        "question_id": 11,
+        "rgb_path": "Location/image/11.png",
+        "depth_path": "Location/11.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9f07e71676b09cb9a3cfd39a3c738f0050556a873728d449371909f4d97df3e0",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 434.7748107910156,
+        "depth_sha256": "3cebcfd09ca4da6bc6246b2a479f55f7cc79ad73cf03453d6fd134f2da9837b1"
+      },
+      {
+        "question_id": 12,
+        "rgb_path": "Location/image/12.png",
+        "depth_path": "Location/12.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9f07e71676b09cb9a3cfd39a3c738f0050556a873728d449371909f4d97df3e0",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 434.7748107910156,
+        "depth_sha256": "3cebcfd09ca4da6bc6246b2a479f55f7cc79ad73cf03453d6fd134f2da9837b1"
+      },
+      {
+        "question_id": 13,
+        "rgb_path": "Location/image/13.png",
+        "depth_path": "Location/13.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 451.1789245605469,
+        "depth_sha256": "6bfef47d6709f9e2c31e86ea51b2249ab1f35233b387628422d3770a44a54e3a"
+      },
+      {
+        "question_id": 14,
+        "rgb_path": "Location/image/14.png",
+        "depth_path": "Location/14.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "7f2ffccc40c617551e30be1fa60c2ddf7731073927ed6d23e7aa4c34c3662d89",
+        "constant": false,
+        "min_relative": 13.374236106872559,
+        "max_relative": 611.2871704101562,
+        "depth_sha256": "83d3e4ecf81f2ae801841d66818cc17f562fc09aecf42403cdb3f14c99948e75"
+      },
+      {
+        "question_id": 15,
+        "rgb_path": "Location/image/15.png",
+        "depth_path": "Location/15.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 451.1789245605469,
+        "depth_sha256": "6bfef47d6709f9e2c31e86ea51b2249ab1f35233b387628422d3770a44a54e3a"
+      },
+      {
+        "question_id": 16,
+        "rgb_path": "Location/image/16.png",
+        "depth_path": "Location/16.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 451.1789245605469,
+        "depth_sha256": "6bfef47d6709f9e2c31e86ea51b2249ab1f35233b387628422d3770a44a54e3a"
+      },
+      {
+        "question_id": 17,
+        "rgb_path": "Location/image/17.png",
+        "depth_path": "Location/17.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "e66762f095182656035fb9d038b4f1e0b3fedb0055581ea193b16d66e01fd637",
+        "constant": false,
+        "min_relative": 5.950056552886963,
+        "max_relative": 514.038818359375,
+        "depth_sha256": "aee146f63ea8fb621e51a6c53f02ed066c7d4dd2021bd60de332fe0d9e57f154"
+      },
+      {
+        "question_id": 18,
+        "rgb_path": "Location/image/18.png",
+        "depth_path": "Location/18.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 19,
+        "rgb_path": "Location/image/19.png",
+        "depth_path": "Location/19.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 20,
+        "rgb_path": "Location/image/20.png",
+        "depth_path": "Location/20.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 21,
+        "rgb_path": "Location/image/21.png",
+        "depth_path": "Location/21.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 22,
+        "rgb_path": "Location/image/22.png",
+        "depth_path": "Location/22.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 23,
+        "rgb_path": "Location/image/23.png",
+        "depth_path": "Location/23.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 24,
+        "rgb_path": "Location/image/24.png",
+        "depth_path": "Location/24.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 25,
+        "rgb_path": "Location/image/25.png",
+        "depth_path": "Location/25.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9c8f8fabeb431056fed0162c57e5fbef1a0ce2e63a4164c46ef30f8bca074acd",
+        "constant": false,
+        "min_relative": 4.722720146179199,
+        "max_relative": 583.4501953125,
+        "depth_sha256": "f0e9d3e06ea5bec74ddc96f5cfbf397743eaad6911954b91848d41e37c88660b"
+      },
+      {
+        "question_id": 26,
+        "rgb_path": "Location/image/26.png",
+        "depth_path": "Location/26.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "58e97246196ba80027960135c8240f7b66e4a5b2533cb510cce2172cfa45e71e",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 27,
+        "rgb_path": "Location/image/27.png",
+        "depth_path": "Location/27.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "58e97246196ba80027960135c8240f7b66e4a5b2533cb510cce2172cfa45e71e",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 28,
+        "rgb_path": "Location/image/28.png",
+        "depth_path": "Location/28.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "58e97246196ba80027960135c8240f7b66e4a5b2533cb510cce2172cfa45e71e",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 29,
+        "rgb_path": "Location/image/29.png",
+        "depth_path": "Location/29.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c67a0953e889d994947ca51d606d24f51e01c5e4013717ef1ff828a3611c40b6",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 30,
+        "rgb_path": "Location/image/30.png",
+        "depth_path": "Location/30.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 31,
+        "rgb_path": "Location/image/31.png",
+        "depth_path": "Location/31.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 32,
+        "rgb_path": "Location/image/32.png",
+        "depth_path": "Location/32.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 33,
+        "rgb_path": "Location/image/33.png",
+        "depth_path": "Location/33.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "eb5a9d15b28cd4e329314873dce3a3a6435a0c5fec3ff246a6e5ed634d4daea6",
+        "constant": false,
+        "min_relative": 16.919124603271484,
+        "max_relative": 459.4531555175781,
+        "depth_sha256": "2e201fbe2a3ec2c743f789f48196a4d36f29d1bffa527da20433f90b25ffcef2"
+      },
+      {
+        "question_id": 34,
+        "rgb_path": "Location/image/34.png",
+        "depth_path": "Location/34.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "a9339a89ae988d3377906a780fc6b5e4a0af0bf5ac9441139d202407d92d59b6",
+        "constant": false,
+        "min_relative": 34.25083923339844,
+        "max_relative": 397.1021728515625,
+        "depth_sha256": "6bef46cf399d328741c51a400260cc2184a943b2367e75a5acf0005823910a9d"
+      },
+      {
+        "question_id": 35,
+        "rgb_path": "Location/image/35.png",
+        "depth_path": "Location/35.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "a9339a89ae988d3377906a780fc6b5e4a0af0bf5ac9441139d202407d92d59b6",
+        "constant": false,
+        "min_relative": 34.25083923339844,
+        "max_relative": 397.1021728515625,
+        "depth_sha256": "6bef46cf399d328741c51a400260cc2184a943b2367e75a5acf0005823910a9d"
+      },
+      {
+        "question_id": 36,
+        "rgb_path": "Location/image/36.png",
+        "depth_path": "Location/36.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "a9339a89ae988d3377906a780fc6b5e4a0af0bf5ac9441139d202407d92d59b6",
+        "constant": false,
+        "min_relative": 34.25083923339844,
+        "max_relative": 397.1021728515625,
+        "depth_sha256": "6bef46cf399d328741c51a400260cc2184a943b2367e75a5acf0005823910a9d"
+      },
+      {
+        "question_id": 37,
+        "rgb_path": "Location/image/37.png",
+        "depth_path": "Location/37.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 38,
+        "rgb_path": "Location/image/38.png",
+        "depth_path": "Location/38.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 39,
+        "rgb_path": "Location/image/39.png",
+        "depth_path": "Location/39.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "b45d4375e085c56351c00d47b221255e06a91cb0fc25455a359bfa912fe9488e",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 478.64495849609375,
+        "depth_sha256": "eef341e8a73601e2bc1bc92a1d732fa22e9eedbad05de1b18aafb4f85710df55"
+      },
+      {
+        "question_id": 40,
+        "rgb_path": "Location/image/40.png",
+        "depth_path": "Location/40.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "7122ab7c061afa99850bb1699337e54979075a8729d080e867a68f35a3446f57",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 703.943359375,
+        "depth_sha256": "dd58c2e7e596f37f6d5332b65f77418f74409f1c7fbd855fa89ead1265fb959d"
+      },
+      {
+        "question_id": 41,
+        "rgb_path": "Location/image/41.png",
+        "depth_path": "Location/41.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "ae94bd0652736a5fc2a6bb74db2441b0583fa2a955bdd6842babde7e1989584b",
+        "constant": false,
+        "min_relative": 6.941651821136475,
+        "max_relative": 756.6240844726562,
+        "depth_sha256": "2992e944b77cb9cc2f3456b3c5836f646666ac52821eecb91f2a29ebcd4b6957"
+      },
+      {
+        "question_id": 42,
+        "rgb_path": "Location/image/42.png",
+        "depth_path": "Location/42.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "ae94bd0652736a5fc2a6bb74db2441b0583fa2a955bdd6842babde7e1989584b",
+        "constant": false,
+        "min_relative": 6.941651821136475,
+        "max_relative": 756.6240844726562,
+        "depth_sha256": "2992e944b77cb9cc2f3456b3c5836f646666ac52821eecb91f2a29ebcd4b6957"
+      },
+      {
+        "question_id": 43,
+        "rgb_path": "Location/image/43.png",
+        "depth_path": "Location/43.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "79be20def3e7307f3896eb30991070a29eda4d6c016499f44d7f1d692d10066c",
+        "constant": false,
+        "min_relative": 4.3836894035339355,
+        "max_relative": 632.4758911132812,
+        "depth_sha256": "cd209e8bcc483bf39f98a376a0297d9bc4b4f8d49134745c03011b481470f214"
+      },
+      {
+        "question_id": 44,
+        "rgb_path": "Location/image/44.png",
+        "depth_path": "Location/44.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "1e7b4e1bc9963afb1d42355c2718e1305af8fa98b7433a5b05ec514d74a29ef5",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 628.8064575195312,
+        "depth_sha256": "e12e53517053f4ca98fcff5fce5d7e36bbae9b0a2cb69ebd627549ae6d4eb5ab"
+      },
+      {
+        "question_id": 45,
+        "rgb_path": "Location/image/45.png",
+        "depth_path": "Location/45.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "2e1e0b5cd30a419e11db9fd136eb5cf7767218f60e1c145468eb0cc5f277b17d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 601.1687622070312,
+        "depth_sha256": "60f4665fcf9c8787fc742a55b3d6f1e402e2ff5dda199ba7693b04f75743d789"
+      },
+      {
+        "question_id": 46,
+        "rgb_path": "Location/image/46.png",
+        "depth_path": "Location/46.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "2e1e0b5cd30a419e11db9fd136eb5cf7767218f60e1c145468eb0cc5f277b17d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 601.1687622070312,
+        "depth_sha256": "60f4665fcf9c8787fc742a55b3d6f1e402e2ff5dda199ba7693b04f75743d789"
+      },
+      {
+        "question_id": 47,
+        "rgb_path": "Location/image/47.png",
+        "depth_path": "Location/47.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "2e1e0b5cd30a419e11db9fd136eb5cf7767218f60e1c145468eb0cc5f277b17d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 601.1687622070312,
+        "depth_sha256": "60f4665fcf9c8787fc742a55b3d6f1e402e2ff5dda199ba7693b04f75743d789"
+      },
+      {
+        "question_id": 48,
+        "rgb_path": "Location/image/48.png",
+        "depth_path": "Location/48.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "33e7ad0761d806a17e78f87c2050f24803ebec6ea0850dbb03cc6ea3224968c3",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 710.640869140625,
+        "depth_sha256": "3abfba09db975f94631855a3ab8479c6f454afb4c0ea5ea8d1be1c9c2d2332ab"
+      },
+      {
+        "question_id": 49,
+        "rgb_path": "Location/image/49.png",
+        "depth_path": "Location/49.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "33e7ad0761d806a17e78f87c2050f24803ebec6ea0850dbb03cc6ea3224968c3",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 710.640869140625,
+        "depth_sha256": "3abfba09db975f94631855a3ab8479c6f454afb4c0ea5ea8d1be1c9c2d2332ab"
+      },
+      {
+        "question_id": 50,
+        "rgb_path": "Location/image/50.png",
+        "depth_path": "Location/50.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "75987abe248bc980e4f8a69a44efa22559b211b67d40dcbd4b379a216245baa4",
+        "constant": false,
+        "min_relative": 27.356786727905273,
+        "max_relative": 706.7691040039062,
+        "depth_sha256": "f4dbba34c55a6dbae6b3b3bb0b23e78ec7e3fb7a2920b7de0ed5af501bfb3f66"
+      },
+      {
+        "question_id": 51,
+        "rgb_path": "Location/image/51.png",
+        "depth_path": "Location/51.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "d64c7fedd67aab0de393a70e98ca591eaab7dcf33a37d90d017df39be36e2466",
+        "constant": false,
+        "min_relative": 3.668283462524414,
+        "max_relative": 472.61566162109375,
+        "depth_sha256": "afce0b946669bd7d805c39ee6faf47b0694cf3de196c80ddbc68f6e028639046"
+      },
+      {
+        "question_id": 52,
+        "rgb_path": "Location/image/52.png",
+        "depth_path": "Location/52.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "d64c7fedd67aab0de393a70e98ca591eaab7dcf33a37d90d017df39be36e2466",
+        "constant": false,
+        "min_relative": 3.668283462524414,
+        "max_relative": 472.61566162109375,
+        "depth_sha256": "afce0b946669bd7d805c39ee6faf47b0694cf3de196c80ddbc68f6e028639046"
+      },
+      {
+        "question_id": 53,
+        "rgb_path": "Location/image/53.png",
+        "depth_path": "Location/53.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "d64c7fedd67aab0de393a70e98ca591eaab7dcf33a37d90d017df39be36e2466",
+        "constant": false,
+        "min_relative": 3.668283462524414,
+        "max_relative": 472.61566162109375,
+        "depth_sha256": "afce0b946669bd7d805c39ee6faf47b0694cf3de196c80ddbc68f6e028639046"
+      },
+      {
+        "question_id": 54,
+        "rgb_path": "Location/image/54.png",
+        "depth_path": "Location/54.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "8e330543a5ae45ef838c09706389de7c7c1a401b9d49c7e9220ea722c118b9a5",
+        "constant": false,
+        "min_relative": 17.618087768554688,
+        "max_relative": 665.7674560546875,
+        "depth_sha256": "cd5137a96b0115fd6d00b8484e89dc691b507d4442b9237212531f4d1eb04b65"
+      },
+      {
+        "question_id": 55,
+        "rgb_path": "Location/image/55.png",
+        "depth_path": "Location/55.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "fedaeaf8cf85690d981755bc4ad972dbe5b289c15fae5979bae6fb66564ab029",
+        "constant": false,
+        "min_relative": 17.594507217407227,
+        "max_relative": 420.9058837890625,
+        "depth_sha256": "3dd70b252d634c5153d68e9a312e9e0b69c3652c303340b7e47a7ae6f7f5a063"
+      },
+      {
+        "question_id": 56,
+        "rgb_path": "Location/image/56.png",
+        "depth_path": "Location/56.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "26391b9d9e77130c7e4631896a3c06ca2b3160826a6367a731943b5087f5ec18",
+        "constant": false,
+        "min_relative": 14.963321685791016,
+        "max_relative": 443.1648254394531,
+        "depth_sha256": "8f093029e104578def644f5e69516873becbbaf3e69907b09956dc2ada2fb909"
+      },
+      {
+        "question_id": 57,
+        "rgb_path": "Location/image/57.png",
+        "depth_path": "Location/57.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "a9a9a47087f32f46cc9bc0b6aa0d357271a2af27128645644e2bf25b3fdb854b",
+        "constant": false,
+        "min_relative": 9.376076698303223,
+        "max_relative": 524.7091064453125,
+        "depth_sha256": "cdab7055169fdf0381451a6817b5bf4b3469325b30f638bcd252e971a85ea34a"
+      },
+      {
+        "question_id": 58,
+        "rgb_path": "Location/image/58.png",
+        "depth_path": "Location/58.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "c9aefad885d623b034f9c4298baace15aebb3c80a16e03693d51404cdcdef6cc",
+        "constant": false,
+        "min_relative": 0.18033602833747864,
+        "max_relative": 941.5912475585938,
+        "depth_sha256": "878f5d34dbb18f7e738fb5125d46f789e6d70afeada0ca6eaf6ffd994bd54536"
+      },
+      {
+        "question_id": 59,
+        "rgb_path": "Location/image/59.png",
+        "depth_path": "Location/59.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "84f7e3aa5fd73b2c0cc233546c2f8d6ff77bffae4d6ea52ce36b90a458f32d91",
+        "constant": false,
+        "min_relative": 7.649242401123047,
+        "max_relative": 450.2212219238281,
+        "depth_sha256": "ead675f868eeb950e286f4b86fe2777fad241b9acad8b0c250eebd5d72ad9b2a"
+      },
+      {
+        "question_id": 60,
+        "rgb_path": "Location/image/60.png",
+        "depth_path": "Location/60.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "5c064a5a024ffbdcf2f6ed9b3cce3a1937595f5521835f73963a33a7d23645cb",
+        "constant": false,
+        "min_relative": 4.015745162963867,
+        "max_relative": 618.0364379882812,
+        "depth_sha256": "b17eb6615051b3b87b4330681d33018e646780b5edeb2856bd4e32db6cb17cbd"
+      },
+      {
+        "question_id": 61,
+        "rgb_path": "Location/image/61.png",
+        "depth_path": "Location/61.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "5c064a5a024ffbdcf2f6ed9b3cce3a1937595f5521835f73963a33a7d23645cb",
+        "constant": false,
+        "min_relative": 4.015745162963867,
+        "max_relative": 618.0364379882812,
+        "depth_sha256": "b17eb6615051b3b87b4330681d33018e646780b5edeb2856bd4e32db6cb17cbd"
+      },
+      {
+        "question_id": 62,
+        "rgb_path": "Location/image/62.png",
+        "depth_path": "Location/62.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "896af19e9a71b2bd8a1d9e4c97c7e110ab18adc42ddbe847dc4e11388f8f3c1a",
+        "constant": false,
+        "min_relative": 27.671646118164062,
+        "max_relative": 328.1325988769531,
+        "depth_sha256": "c2733677d95a0caf8ff3ae3f3242ab119da4169f56ae2ffce658ddf200f98f72"
+      },
+      {
+        "question_id": 63,
+        "rgb_path": "Location/image/63.png",
+        "depth_path": "Location/63.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "896af19e9a71b2bd8a1d9e4c97c7e110ab18adc42ddbe847dc4e11388f8f3c1a",
+        "constant": false,
+        "min_relative": 27.671646118164062,
+        "max_relative": 328.1325988769531,
+        "depth_sha256": "c2733677d95a0caf8ff3ae3f3242ab119da4169f56ae2ffce658ddf200f98f72"
+      },
+      {
+        "question_id": 64,
+        "rgb_path": "Location/image/64.png",
+        "depth_path": "Location/64.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "0ef09c0de56df963431c1deadaf03895674588791efe074d5dc266f893eeb21e",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 719.3782348632812,
+        "depth_sha256": "a24e8361bee2c13dfaf3e8cebf8c95680847c8ff744e6c4f9eed3859924cfb28"
+      },
+      {
+        "question_id": 65,
+        "rgb_path": "Location/image/65.png",
+        "depth_path": "Location/65.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "0ef09c0de56df963431c1deadaf03895674588791efe074d5dc266f893eeb21e",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 719.3782348632812,
+        "depth_sha256": "a24e8361bee2c13dfaf3e8cebf8c95680847c8ff744e6c4f9eed3859924cfb28"
+      },
+      {
+        "question_id": 66,
+        "rgb_path": "Location/image/66.png",
+        "depth_path": "Location/66.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "75bb661334102de0af0a8c6f1a7f6f521f569e0aae930b9e6501330692193c36",
+        "constant": false,
+        "min_relative": 19.12803840637207,
+        "max_relative": 433.373046875,
+        "depth_sha256": "be047f6af85d997727d488cc735cdf650a0050edd2ac1303cfdd28a2e1d65df6"
+      },
+      {
+        "question_id": 67,
+        "rgb_path": "Location/image/67.png",
+        "depth_path": "Location/67.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      },
+      {
+        "question_id": 68,
+        "rgb_path": "Location/image/68.png",
+        "depth_path": "Location/68.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "d6183dc786f5a49e11a3e8a8d47e7e454ead985bd060317a5bf714f0ee08b435",
+        "constant": false,
+        "min_relative": 13.184674263000488,
+        "max_relative": 472.14398193359375,
+        "depth_sha256": "be3c18b13c7d160a20f9cd4c80a04f92c808b4b4b436934ff251beb3ab633ecf"
+      },
+      {
+        "question_id": 69,
+        "rgb_path": "Location/image/69.png",
+        "depth_path": "Location/69.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "d6183dc786f5a49e11a3e8a8d47e7e454ead985bd060317a5bf714f0ee08b435",
+        "constant": false,
+        "min_relative": 13.184674263000488,
+        "max_relative": 472.14398193359375,
+        "depth_sha256": "be3c18b13c7d160a20f9cd4c80a04f92c808b4b4b436934ff251beb3ab633ecf"
+      },
+      {
+        "question_id": 70,
+        "rgb_path": "Location/image/70.png",
+        "depth_path": "Location/70.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "d6183dc786f5a49e11a3e8a8d47e7e454ead985bd060317a5bf714f0ee08b435",
+        "constant": false,
+        "min_relative": 13.184674263000488,
+        "max_relative": 472.14398193359375,
+        "depth_sha256": "be3c18b13c7d160a20f9cd4c80a04f92c808b4b4b436934ff251beb3ab633ecf"
+      },
+      {
+        "question_id": 71,
+        "rgb_path": "Location/image/71.png",
+        "depth_path": "Location/71.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "a0a08b04f8b59ee2c1224f737ba65f0d5da4a83e5252e097e1e8d2600c9838b8",
+        "constant": false,
+        "min_relative": 42.04393768310547,
+        "max_relative": 535.27587890625,
+        "depth_sha256": "b8998b6c224fa8808a2aca4722703368a3672afb0309b95ef7e01cc309a0a9c8"
+      },
+      {
+        "question_id": 72,
+        "rgb_path": "Location/image/72.png",
+        "depth_path": "Location/72.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "059430342ae9e89a1b2b03882f7484d566b7fa551f609b38d95a3692b63dd192",
+        "constant": false,
+        "min_relative": 6.405757904052734,
+        "max_relative": 443.3910217285156,
+        "depth_sha256": "66e00203b0537f6c17b103c1d9bd1933b42efa4f2254cacec939d1221245bb89"
+      },
+      {
+        "question_id": 73,
+        "rgb_path": "Location/image/73.png",
+        "depth_path": "Location/73.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "dfe9f3c947a52c55751042a0fc3229fa620e0292cb5d7e7f243d284c9df017d7",
+        "constant": false,
+        "min_relative": 31.129880905151367,
+        "max_relative": 454.42596435546875,
+        "depth_sha256": "5191584c90cb05acbf5ad0c826690d1efb6f638dcab30c77c9268cbfe3df828c"
+      },
+      {
+        "question_id": 74,
+        "rgb_path": "Location/image/74.png",
+        "depth_path": "Location/74.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "feffed87c2ddbf0f201621ee470e37cd9ba2507b6e2c1be39cd9b29ff8190150",
+        "constant": false,
+        "min_relative": 3.37839937210083,
+        "max_relative": 683.1071166992188,
+        "depth_sha256": "27a26921d0736c371434af2f97e30ebe975f9b1e8909a4c4b418e887a3201179"
+      },
+      {
+        "question_id": 75,
+        "rgb_path": "Location/image/75.png",
+        "depth_path": "Location/75.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "feffed87c2ddbf0f201621ee470e37cd9ba2507b6e2c1be39cd9b29ff8190150",
+        "constant": false,
+        "min_relative": 3.37839937210083,
+        "max_relative": 683.1071166992188,
+        "depth_sha256": "27a26921d0736c371434af2f97e30ebe975f9b1e8909a4c4b418e887a3201179"
+      },
+      {
+        "question_id": 76,
+        "rgb_path": "Location/image/76.png",
+        "depth_path": "Location/76.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "42b88992ca6f7a9835eec8d10df81cc2e4ef9eb07133eb561167243257e6943b",
+        "constant": false,
+        "min_relative": 40.24167251586914,
+        "max_relative": 359.3897399902344,
+        "depth_sha256": "717d94eea1590225cffedc71fbead7ca838aed34e0cbed7bb9cf2c52eadfbb2d"
+      },
+      {
+        "question_id": 77,
+        "rgb_path": "Location/image/77.png",
+        "depth_path": "Location/77.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "c3590ffaab704240b8938264ee4f565747ad589f2e7e015ac6c8c31e4e2d40f8",
+        "constant": false,
+        "min_relative": 14.372660636901855,
+        "max_relative": 474.76739501953125,
+        "depth_sha256": "d5b49277122123f79134433bdee6bd7b5ef842988958651c2383c0a078c0258f"
+      },
+      {
+        "question_id": 78,
+        "rgb_path": "Location/image/78.png",
+        "depth_path": "Location/78.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "d09e934367462f2f47572c4738d37429e2e9c631ed476e65aa1abe23cd85ce3c",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 609.1072387695312,
+        "depth_sha256": "c4a5ce6424e720e2d95b0555e65b397a6e89f38f1e4325b56f08ca7d7db23045"
+      },
+      {
+        "question_id": 79,
+        "rgb_path": "Location/image/79.png",
+        "depth_path": "Location/79.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "4acc199d988c07dcbce10acb9d04c81f7d243c1cbeeb4773a1422b06b4c2e925",
+        "constant": false,
+        "min_relative": 31.79005241394043,
+        "max_relative": 545.9287719726562,
+        "depth_sha256": "9597ff08b1765ebdae4f54a730449512b55b85b40b3b47a2431bc12c6fb748cb"
+      },
+      {
+        "question_id": 80,
+        "rgb_path": "Location/image/80.png",
+        "depth_path": "Location/80.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "a54002342909c226e515258c0af4ed8de43da1aca8d5a3d22d2ac01fdd2316af",
+        "constant": false,
+        "min_relative": 64.86831665039062,
+        "max_relative": 414.84637451171875,
+        "depth_sha256": "459a0866d7301e8cada0e40b37c5927cbfc8013cd935a4b0504d68acba968d92"
+      },
+      {
+        "question_id": 81,
+        "rgb_path": "Location/image/81.png",
+        "depth_path": "Location/81.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "76da45bac4f7b5e274cf910c9359cc639dfa6f3d428c9b4df50ec9c7b99164a7",
+        "constant": false,
+        "min_relative": 4.932192802429199,
+        "max_relative": 643.5743408203125,
+        "depth_sha256": "e0697a673bd71aea5e0a1940b3398131c81c81375485f197972b74b20763e173"
+      },
+      {
+        "question_id": 82,
+        "rgb_path": "Location/image/82.png",
+        "depth_path": "Location/82.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "ef26f2b44d2d5d8b7febd4ac7766c1ea07ad2f6c914fb27db91bbfa5c6156ce9",
+        "constant": false,
+        "min_relative": 7.433210372924805,
+        "max_relative": 634.483642578125,
+        "depth_sha256": "93a2390d78278adf8b0d9b735b7900798e18dac41d0a233c8d5d9253170e00b6"
+      },
+      {
+        "question_id": 83,
+        "rgb_path": "Location/image/83.png",
+        "depth_path": "Location/83.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "274ed23b1e9c1ba968cde19b7f411056cb84a7c756e546e00f3e15f8da2a6d67",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 445.08984375,
+        "depth_sha256": "aadac3c232f4d5f33e4097b6fa60ddc36c1b1c271366ac8872de0446d1e8aaf2"
+      },
+      {
+        "question_id": 84,
+        "rgb_path": "Location/image/84.png",
+        "depth_path": "Location/84.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "7a1a9d521c829568db9295f291af2cbb5565f33601863405d005e62352010d1e",
+        "constant": false,
+        "min_relative": 0.6227160692214966,
+        "max_relative": 481.9906311035156,
+        "depth_sha256": "7f6b102eca1660dfaacb38475824119401a9f28995c5220da17661de4900bd4b"
+      },
+      {
+        "question_id": 85,
+        "rgb_path": "Location/image/85.png",
+        "depth_path": "Location/85.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "264864bbf3e00d48b3eafda66a46e0ee371cdaa13b781e91b0289078ec7f9590",
+        "constant": false,
+        "min_relative": 6.0180840492248535,
+        "max_relative": 502.5318298339844,
+        "depth_sha256": "ec54ffbe5b8bab06232ef2e10238d3f2ed6b97667a4849d3138bcb7b6aec5d53"
+      },
+      {
+        "question_id": 86,
+        "rgb_path": "Location/image/86.png",
+        "depth_path": "Location/86.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "477deb8e904f779a110843bcfbdc87f15463f5cbee835369a4b2025a224cf798",
+        "constant": false,
+        "min_relative": 65.59367370605469,
+        "max_relative": 304.7109069824219,
+        "depth_sha256": "41cfb8189e821220e701e9b3c46101db89589240e66b042c7a3ab1a589a8d80c"
+      },
+      {
+        "question_id": 87,
+        "rgb_path": "Location/image/87.png",
+        "depth_path": "Location/87.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "96019530ef372d707208b8fd7ad188b2a5cbd041280bf7f64d71a86e294a7227",
+        "constant": false,
+        "min_relative": 7.797310829162598,
+        "max_relative": 744.4939575195312,
+        "depth_sha256": "064360eab969100daae0d9a2beffd5076d5181f044e7e517264de5a23fff9183"
+      },
+      {
+        "question_id": 88,
+        "rgb_path": "Location/image/88.png",
+        "depth_path": "Location/88.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "773c0c803d5adb31cd6048c460e2199f033b88b64677358479395263b61b5300",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 651.5108032226562,
+        "depth_sha256": "acf574553365abccc8bd440ea1b4b1fe2fee16eb1979618c600831bddb1e1f63"
+      },
+      {
+        "question_id": 89,
+        "rgb_path": "Location/image/89.png",
+        "depth_path": "Location/89.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "b137b1383288b3515ec58341a526d43fc385d6438ddcc8f66dfd71644786cdd5",
+        "constant": false,
+        "min_relative": 0.7432143092155457,
+        "max_relative": 586.664306640625,
+        "depth_sha256": "2e9a1bd110b9f83c78681c2d2f0360a1ead4aef8ff9ddf587a8ab6904df14651"
+      },
+      {
+        "question_id": 90,
+        "rgb_path": "Location/image/90.png",
+        "depth_path": "Location/90.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "a568e3577e25a05fc9284803de865537b5dc071f42be73325bdc486a25636163",
+        "constant": false,
+        "min_relative": 24.109575271606445,
+        "max_relative": 356.4729919433594,
+        "depth_sha256": "f542fd69443eb411fc613ea02fc03f70da1d15740e54a7e4bd3f4b0c374c7cf9"
+      },
+      {
+        "question_id": 91,
+        "rgb_path": "Location/image/91.png",
+        "depth_path": "Location/91.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "f7ada29c97374fcfa73e04fff42d74c1556cc6c003ef2cbc57ba345a22f1e9de",
+        "constant": false,
+        "min_relative": 5.647209644317627,
+        "max_relative": 458.4073181152344,
+        "depth_sha256": "1c5112b4760c0dd8f4e8438f2d5aa6e6f9c69664a55edc5d84f72680e76fe19d"
+      },
+      {
+        "question_id": 92,
+        "rgb_path": "Location/image/92.png",
+        "depth_path": "Location/92.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1901c8d051b0c806a0582f20f03ae7d6c8863b0cce0000df3387b658b831cbbe",
+        "constant": false,
+        "min_relative": 6.175970077514648,
+        "max_relative": 606.044921875,
+        "depth_sha256": "b0803cf897d8189ffa1e21ea203bf5ac8f044c45f5c9da8eedc4ecb2fe0d8364"
+      },
+      {
+        "question_id": 93,
+        "rgb_path": "Location/image/93.png",
+        "depth_path": "Location/93.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d7dc1ff59a02c6a758d4ac51f8e109e19b18c30f45075f633748114b3e15190f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 542.18798828125,
+        "depth_sha256": "808a2b1d1db78b7d09a857b22e83fa542e020455939ca3abaa28e580166ecf2d"
+      },
+      {
+        "question_id": 94,
+        "rgb_path": "Location/image/94.png",
+        "depth_path": "Location/94.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 95,
+        "rgb_path": "Location/image/95.png",
+        "depth_path": "Location/95.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "7122ab7c061afa99850bb1699337e54979075a8729d080e867a68f35a3446f57",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 703.943359375,
+        "depth_sha256": "dd58c2e7e596f37f6d5332b65f77418f74409f1c7fbd855fa89ead1265fb959d"
+      },
+      {
+        "question_id": 96,
+        "rgb_path": "Location/image/96.png",
+        "depth_path": "Location/96.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "84f7e3aa5fd73b2c0cc233546c2f8d6ff77bffae4d6ea52ce36b90a458f32d91",
+        "constant": false,
+        "min_relative": 7.649242401123047,
+        "max_relative": 450.2212219238281,
+        "depth_sha256": "ead675f868eeb950e286f4b86fe2777fad241b9acad8b0c250eebd5d72ad9b2a"
+      },
+      {
+        "question_id": 97,
+        "rgb_path": "Location/image/97.png",
+        "depth_path": "Location/97.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "0ef09c0de56df963431c1deadaf03895674588791efe074d5dc266f893eeb21e",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 719.3782348632812,
+        "depth_sha256": "a24e8361bee2c13dfaf3e8cebf8c95680847c8ff744e6c4f9eed3859924cfb28"
+      },
+      {
+        "question_id": 98,
+        "rgb_path": "Location/image/98.png",
+        "depth_path": "Location/98.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      },
+      {
+        "question_id": 99,
+        "rgb_path": "Location/image/99.png",
+        "depth_path": "Location/99.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      }
+    ],
+    "Placement": [
+      {
+        "question_id": 0,
+        "rgb_path": "Placement/image/0.png",
+        "depth_path": "Placement/0.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 1,
+        "rgb_path": "Placement/image/1.png",
+        "depth_path": "Placement/1.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 2,
+        "rgb_path": "Placement/image/2.png",
+        "depth_path": "Placement/2.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 3,
+        "rgb_path": "Placement/image/3.png",
+        "depth_path": "Placement/3.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 4,
+        "rgb_path": "Placement/image/4.png",
+        "depth_path": "Placement/4.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 5,
+        "rgb_path": "Placement/image/5.png",
+        "depth_path": "Placement/5.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bed64ce8a03bbc94c03fade8d3148e4706e64246132723cc375ee4a2de869b0d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 674.0869750976562,
+        "depth_sha256": "ddcab2f606a7693b4ca3b178b31a42b1b518ae14889935ecbc30b8a337f3bb09"
+      },
+      {
+        "question_id": 6,
+        "rgb_path": "Placement/image/6.png",
+        "depth_path": "Placement/6.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bed64ce8a03bbc94c03fade8d3148e4706e64246132723cc375ee4a2de869b0d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 674.0869750976562,
+        "depth_sha256": "ddcab2f606a7693b4ca3b178b31a42b1b518ae14889935ecbc30b8a337f3bb09"
+      },
+      {
+        "question_id": 7,
+        "rgb_path": "Placement/image/7.png",
+        "depth_path": "Placement/7.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bed64ce8a03bbc94c03fade8d3148e4706e64246132723cc375ee4a2de869b0d",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 674.0869750976562,
+        "depth_sha256": "ddcab2f606a7693b4ca3b178b31a42b1b518ae14889935ecbc30b8a337f3bb09"
+      },
+      {
+        "question_id": 8,
+        "rgb_path": "Placement/image/8.png",
+        "depth_path": "Placement/8.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 9,
+        "rgb_path": "Placement/image/9.png",
+        "depth_path": "Placement/9.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 10,
+        "rgb_path": "Placement/image/10.png",
+        "depth_path": "Placement/10.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 11,
+        "rgb_path": "Placement/image/11.png",
+        "depth_path": "Placement/11.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "caf9fcb710461c3b02011baa4ecdfcc7dc8b0513d73a8c72dbba14075ea9e04f",
+        "constant": false,
+        "min_relative": 21.253616333007812,
+        "max_relative": 377.0638122558594,
+        "depth_sha256": "5d7550c757ba79c95c3dc70bc8b2454db01c921b9a08e3bc1b417a2361fec89f"
+      },
+      {
+        "question_id": 12,
+        "rgb_path": "Placement/image/12.png",
+        "depth_path": "Placement/12.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "caf9fcb710461c3b02011baa4ecdfcc7dc8b0513d73a8c72dbba14075ea9e04f",
+        "constant": false,
+        "min_relative": 21.253616333007812,
+        "max_relative": 377.0638122558594,
+        "depth_sha256": "5d7550c757ba79c95c3dc70bc8b2454db01c921b9a08e3bc1b417a2361fec89f"
+      },
+      {
+        "question_id": 13,
+        "rgb_path": "Placement/image/13.png",
+        "depth_path": "Placement/13.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "caf9fcb710461c3b02011baa4ecdfcc7dc8b0513d73a8c72dbba14075ea9e04f",
+        "constant": false,
+        "min_relative": 21.253616333007812,
+        "max_relative": 377.0638122558594,
+        "depth_sha256": "5d7550c757ba79c95c3dc70bc8b2454db01c921b9a08e3bc1b417a2361fec89f"
+      },
+      {
+        "question_id": 14,
+        "rgb_path": "Placement/image/14.png",
+        "depth_path": "Placement/14.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "e76bc0665af58db7eb241c4386d8b93c3f8e007ca4e4fdd5179794a1002a55db",
+        "constant": false,
+        "min_relative": 13.374236106872559,
+        "max_relative": 611.2871704101562,
+        "depth_sha256": "83d3e4ecf81f2ae801841d66818cc17f562fc09aecf42403cdb3f14c99948e75"
+      },
+      {
+        "question_id": 15,
+        "rgb_path": "Placement/image/15.png",
+        "depth_path": "Placement/15.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "e76bc0665af58db7eb241c4386d8b93c3f8e007ca4e4fdd5179794a1002a55db",
+        "constant": false,
+        "min_relative": 13.374236106872559,
+        "max_relative": 611.2871704101562,
+        "depth_sha256": "83d3e4ecf81f2ae801841d66818cc17f562fc09aecf42403cdb3f14c99948e75"
+      },
+      {
+        "question_id": 16,
+        "rgb_path": "Placement/image/16.png",
+        "depth_path": "Placement/16.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "e76bc0665af58db7eb241c4386d8b93c3f8e007ca4e4fdd5179794a1002a55db",
+        "constant": false,
+        "min_relative": 13.374236106872559,
+        "max_relative": 611.2871704101562,
+        "depth_sha256": "83d3e4ecf81f2ae801841d66818cc17f562fc09aecf42403cdb3f14c99948e75"
+      },
+      {
+        "question_id": 17,
+        "rgb_path": "Placement/image/17.png",
+        "depth_path": "Placement/17.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "586da43ebe25dd895a407cb57f33ca0e3f4398b1d9a35d646c6655dd7623031b",
+        "constant": false,
+        "min_relative": 45.07063674926758,
+        "max_relative": 456.4178466796875,
+        "depth_sha256": "c998ed2933b69b6586587e7f8fcf2a27a39b9d5c7848642e225ec5d191b46323"
+      },
+      {
+        "question_id": 18,
+        "rgb_path": "Placement/image/18.png",
+        "depth_path": "Placement/18.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "586da43ebe25dd895a407cb57f33ca0e3f4398b1d9a35d646c6655dd7623031b",
+        "constant": false,
+        "min_relative": 45.07063674926758,
+        "max_relative": 456.4178466796875,
+        "depth_sha256": "c998ed2933b69b6586587e7f8fcf2a27a39b9d5c7848642e225ec5d191b46323"
+      },
+      {
+        "question_id": 19,
+        "rgb_path": "Placement/image/19.png",
+        "depth_path": "Placement/19.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b5a8706a2bc89c3df23ae79a51bf1ff2e4c5d4cae90b6aa81fe0cb792d0d7dc2",
+        "constant": false,
+        "min_relative": 5.3852410316467285,
+        "max_relative": 731.8561401367188,
+        "depth_sha256": "0d22570a8e663c2248f4ff44788992dd9b2b79c9dcdbb32238efdfb304c44b28"
+      },
+      {
+        "question_id": 20,
+        "rgb_path": "Placement/image/20.png",
+        "depth_path": "Placement/20.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b5a8706a2bc89c3df23ae79a51bf1ff2e4c5d4cae90b6aa81fe0cb792d0d7dc2",
+        "constant": false,
+        "min_relative": 5.3852410316467285,
+        "max_relative": 731.8561401367188,
+        "depth_sha256": "0d22570a8e663c2248f4ff44788992dd9b2b79c9dcdbb32238efdfb304c44b28"
+      },
+      {
+        "question_id": 21,
+        "rgb_path": "Placement/image/21.png",
+        "depth_path": "Placement/21.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 22,
+        "rgb_path": "Placement/image/22.png",
+        "depth_path": "Placement/22.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 23,
+        "rgb_path": "Placement/image/23.png",
+        "depth_path": "Placement/23.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 24,
+        "rgb_path": "Placement/image/24.png",
+        "depth_path": "Placement/24.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 25,
+        "rgb_path": "Placement/image/25.png",
+        "depth_path": "Placement/25.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 26,
+        "rgb_path": "Placement/image/26.png",
+        "depth_path": "Placement/26.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4bda1c7819c4dcca08b142333ea7d66af92e3adf69b6152c19bc7b2b4fa67b23",
+        "constant": false,
+        "min_relative": 9.41259765625,
+        "max_relative": 530.8951416015625,
+        "depth_sha256": "583d6175da60919d4c7e6b202bdae01a1bacea40b39af2b97f0e40c71d064312"
+      },
+      {
+        "question_id": 27,
+        "rgb_path": "Placement/image/27.png",
+        "depth_path": "Placement/27.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4bda1c7819c4dcca08b142333ea7d66af92e3adf69b6152c19bc7b2b4fa67b23",
+        "constant": false,
+        "min_relative": 9.41259765625,
+        "max_relative": 530.8951416015625,
+        "depth_sha256": "583d6175da60919d4c7e6b202bdae01a1bacea40b39af2b97f0e40c71d064312"
+      },
+      {
+        "question_id": 28,
+        "rgb_path": "Placement/image/28.png",
+        "depth_path": "Placement/28.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 29,
+        "rgb_path": "Placement/image/29.png",
+        "depth_path": "Placement/29.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 30,
+        "rgb_path": "Placement/image/30.png",
+        "depth_path": "Placement/30.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 31,
+        "rgb_path": "Placement/image/31.png",
+        "depth_path": "Placement/31.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 32,
+        "rgb_path": "Placement/image/32.png",
+        "depth_path": "Placement/32.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 33,
+        "rgb_path": "Placement/image/33.png",
+        "depth_path": "Placement/33.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "caf9fcb710461c3b02011baa4ecdfcc7dc8b0513d73a8c72dbba14075ea9e04f",
+        "constant": false,
+        "min_relative": 21.253616333007812,
+        "max_relative": 377.0638122558594,
+        "depth_sha256": "5d7550c757ba79c95c3dc70bc8b2454db01c921b9a08e3bc1b417a2361fec89f"
+      },
+      {
+        "question_id": 34,
+        "rgb_path": "Placement/image/34.png",
+        "depth_path": "Placement/34.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "8c16e9a5edac47db8bff585e307cb16be35f81c4192bf183de0d260422cdbe73",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 383.28448486328125,
+        "depth_sha256": "7bed353b4ef39b86788ea2499822870d20e8d1f49ddc08e39548545b0d21781c"
+      },
+      {
+        "question_id": 35,
+        "rgb_path": "Placement/image/35.png",
+        "depth_path": "Placement/35.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "8c16e9a5edac47db8bff585e307cb16be35f81c4192bf183de0d260422cdbe73",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 383.28448486328125,
+        "depth_sha256": "7bed353b4ef39b86788ea2499822870d20e8d1f49ddc08e39548545b0d21781c"
+      },
+      {
+        "question_id": 36,
+        "rgb_path": "Placement/image/36.png",
+        "depth_path": "Placement/36.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "8c16e9a5edac47db8bff585e307cb16be35f81c4192bf183de0d260422cdbe73",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 383.28448486328125,
+        "depth_sha256": "7bed353b4ef39b86788ea2499822870d20e8d1f49ddc08e39548545b0d21781c"
+      },
+      {
+        "question_id": 37,
+        "rgb_path": "Placement/image/37.png",
+        "depth_path": "Placement/37.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9201b2827619fbf436b3765b850207b82a684488eec977890792565705a7a605",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 414.5652160644531,
+        "depth_sha256": "010ea82abc5336a4f8e02eec68581f6b8b13cc5ccf9a95bcf06ec7fd56775eb5"
+      },
+      {
+        "question_id": 38,
+        "rgb_path": "Placement/image/38.png",
+        "depth_path": "Placement/38.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9201b2827619fbf436b3765b850207b82a684488eec977890792565705a7a605",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 414.5652160644531,
+        "depth_sha256": "010ea82abc5336a4f8e02eec68581f6b8b13cc5ccf9a95bcf06ec7fd56775eb5"
+      },
+      {
+        "question_id": 39,
+        "rgb_path": "Placement/image/39.png",
+        "depth_path": "Placement/39.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9201b2827619fbf436b3765b850207b82a684488eec977890792565705a7a605",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 414.5652160644531,
+        "depth_sha256": "010ea82abc5336a4f8e02eec68581f6b8b13cc5ccf9a95bcf06ec7fd56775eb5"
+      },
+      {
+        "question_id": 40,
+        "rgb_path": "Placement/image/40.png",
+        "depth_path": "Placement/40.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c95e8c49164f20bf3d79574326cae4b4d5aa50d2a5d37e31e1dd096b8bf7fe46",
+        "constant": false,
+        "min_relative": 5.593268871307373,
+        "max_relative": 635.9439086914062,
+        "depth_sha256": "148b02b687be1aedc2602e7f6896e64cfe89e6dd85e9ea82ab2a81698450630f"
+      },
+      {
+        "question_id": 41,
+        "rgb_path": "Placement/image/41.png",
+        "depth_path": "Placement/41.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c95e8c49164f20bf3d79574326cae4b4d5aa50d2a5d37e31e1dd096b8bf7fe46",
+        "constant": false,
+        "min_relative": 5.593268871307373,
+        "max_relative": 635.9439086914062,
+        "depth_sha256": "148b02b687be1aedc2602e7f6896e64cfe89e6dd85e9ea82ab2a81698450630f"
+      },
+      {
+        "question_id": 42,
+        "rgb_path": "Placement/image/42.png",
+        "depth_path": "Placement/42.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c95e8c49164f20bf3d79574326cae4b4d5aa50d2a5d37e31e1dd096b8bf7fe46",
+        "constant": false,
+        "min_relative": 5.593268871307373,
+        "max_relative": 635.9439086914062,
+        "depth_sha256": "148b02b687be1aedc2602e7f6896e64cfe89e6dd85e9ea82ab2a81698450630f"
+      },
+      {
+        "question_id": 43,
+        "rgb_path": "Placement/image/43.png",
+        "depth_path": "Placement/43.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c95e8c49164f20bf3d79574326cae4b4d5aa50d2a5d37e31e1dd096b8bf7fe46",
+        "constant": false,
+        "min_relative": 5.593268871307373,
+        "max_relative": 635.9439086914062,
+        "depth_sha256": "148b02b687be1aedc2602e7f6896e64cfe89e6dd85e9ea82ab2a81698450630f"
+      },
+      {
+        "question_id": 44,
+        "rgb_path": "Placement/image/44.png",
+        "depth_path": "Placement/44.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "3948eea66b921a56e3f5477755d8fc4f268f641e09f05acfa885ca95b9147858",
+        "constant": false,
+        "min_relative": 23.80531883239746,
+        "max_relative": 568.3461303710938,
+        "depth_sha256": "437edbd0120659355ccffb50b9b606ec036cc5514df9ffe5273eae45c7277205"
+      },
+      {
+        "question_id": 45,
+        "rgb_path": "Placement/image/45.png",
+        "depth_path": "Placement/45.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "3948eea66b921a56e3f5477755d8fc4f268f641e09f05acfa885ca95b9147858",
+        "constant": false,
+        "min_relative": 23.80531883239746,
+        "max_relative": 568.3461303710938,
+        "depth_sha256": "437edbd0120659355ccffb50b9b606ec036cc5514df9ffe5273eae45c7277205"
+      },
+      {
+        "question_id": 46,
+        "rgb_path": "Placement/image/46.png",
+        "depth_path": "Placement/46.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "3948eea66b921a56e3f5477755d8fc4f268f641e09f05acfa885ca95b9147858",
+        "constant": false,
+        "min_relative": 23.80531883239746,
+        "max_relative": 568.3461303710938,
+        "depth_sha256": "437edbd0120659355ccffb50b9b606ec036cc5514df9ffe5273eae45c7277205"
+      },
+      {
+        "question_id": 47,
+        "rgb_path": "Placement/image/47.png",
+        "depth_path": "Placement/47.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "18fc5c4838ea7313e4b13eadf115d17ebc667e6208ff4bcfbfb33f3a464e09fc",
+        "constant": false,
+        "min_relative": 10.448814392089844,
+        "max_relative": 362.16729736328125,
+        "depth_sha256": "670c19ffc83054015cf4f2152e6cf860d868faa6b092bddfa243f5bd41c76761"
+      },
+      {
+        "question_id": 48,
+        "rgb_path": "Placement/image/48.png",
+        "depth_path": "Placement/48.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 49,
+        "rgb_path": "Placement/image/49.png",
+        "depth_path": "Placement/49.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 50,
+        "rgb_path": "Placement/image/50.png",
+        "depth_path": "Placement/50.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 51,
+        "rgb_path": "Placement/image/51.png",
+        "depth_path": "Placement/51.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 52,
+        "rgb_path": "Placement/image/52.png",
+        "depth_path": "Placement/52.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "992a9c3ae3225fe8fc7318e8916cf7b13080566ca97ddd6299afff4c2e4f27f3",
+        "constant": false,
+        "min_relative": 3.6177289485931396,
+        "max_relative": 433.2259521484375,
+        "depth_sha256": "5ac6ce8a5cf0d3ca41858571fcd127629e72940b0291a07314f15796c7245974"
+      },
+      {
+        "question_id": 53,
+        "rgb_path": "Placement/image/53.png",
+        "depth_path": "Placement/53.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "71db078dd26a35e87a4634b7c3455d79adea34d777953a5b21bd0de8d74f8f7e",
+        "constant": false,
+        "min_relative": 3.6177289485931396,
+        "max_relative": 433.2259521484375,
+        "depth_sha256": "5ac6ce8a5cf0d3ca41858571fcd127629e72940b0291a07314f15796c7245974"
+      },
+      {
+        "question_id": 54,
+        "rgb_path": "Placement/image/54.png",
+        "depth_path": "Placement/54.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "992a9c3ae3225fe8fc7318e8916cf7b13080566ca97ddd6299afff4c2e4f27f3",
+        "constant": false,
+        "min_relative": 3.6177289485931396,
+        "max_relative": 433.2259521484375,
+        "depth_sha256": "5ac6ce8a5cf0d3ca41858571fcd127629e72940b0291a07314f15796c7245974"
+      },
+      {
+        "question_id": 55,
+        "rgb_path": "Placement/image/55.png",
+        "depth_path": "Placement/55.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 56,
+        "rgb_path": "Placement/image/56.png",
+        "depth_path": "Placement/56.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 57,
+        "rgb_path": "Placement/image/57.png",
+        "depth_path": "Placement/57.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 58,
+        "rgb_path": "Placement/image/58.png",
+        "depth_path": "Placement/58.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 59,
+        "rgb_path": "Placement/image/59.png",
+        "depth_path": "Placement/59.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "68cce4ff94e0db0ab5a2b6c48783d980c3bfa3dbe5165563f2c0b590d2808c82",
+        "constant": false,
+        "min_relative": 14.380036354064941,
+        "max_relative": 501.1373291015625,
+        "depth_sha256": "34b1b0d2e0b5c0becb942b98f074494607e2bcac45e2701530618c3c863f4f6e"
+      },
+      {
+        "question_id": 60,
+        "rgb_path": "Placement/image/60.png",
+        "depth_path": "Placement/60.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "eb5a9d15b28cd4e329314873dce3a3a6435a0c5fec3ff246a6e5ed634d4daea6",
+        "constant": false,
+        "min_relative": 16.919124603271484,
+        "max_relative": 459.4531555175781,
+        "depth_sha256": "2e201fbe2a3ec2c743f789f48196a4d36f29d1bffa527da20433f90b25ffcef2"
+      },
+      {
+        "question_id": 61,
+        "rgb_path": "Placement/image/61.png",
+        "depth_path": "Placement/61.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "1ab4b089e7db368319e0b5a4a3653aceee425249d941a363030eb97e54742861",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 62,
+        "rgb_path": "Placement/image/62.png",
+        "depth_path": "Placement/62.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 63,
+        "rgb_path": "Placement/image/63.png",
+        "depth_path": "Placement/63.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "2d66a2900660f123bf9e37dda6b8e78d807a8dd79a696e94aa232bdf0441ad95",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 64,
+        "rgb_path": "Placement/image/64.png",
+        "depth_path": "Placement/64.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c67a0953e889d994947ca51d606d24f51e01c5e4013717ef1ff828a3611c40b6",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 65,
+        "rgb_path": "Placement/image/65.png",
+        "depth_path": "Placement/65.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c67a0953e889d994947ca51d606d24f51e01c5e4013717ef1ff828a3611c40b6",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 66,
+        "rgb_path": "Placement/image/66.png",
+        "depth_path": "Placement/66.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5eabdb6141a1c0b1ac6608a6bd13c17eb8137ec1c7543c7568eab6f9cae42157",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 67,
+        "rgb_path": "Placement/image/67.png",
+        "depth_path": "Placement/67.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "58e97246196ba80027960135c8240f7b66e4a5b2533cb510cce2172cfa45e71e",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 68,
+        "rgb_path": "Placement/image/68.png",
+        "depth_path": "Placement/68.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "94214555fcca034e33db28f26a5028586e0d5c519d43a4238178469cf39d2f75",
+        "constant": false,
+        "min_relative": 4.722720146179199,
+        "max_relative": 583.4501953125,
+        "depth_sha256": "f0e9d3e06ea5bec74ddc96f5cfbf397743eaad6911954b91848d41e37c88660b"
+      },
+      {
+        "question_id": 69,
+        "rgb_path": "Placement/image/69.png",
+        "depth_path": "Placement/69.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9c8f8fabeb431056fed0162c57e5fbef1a0ce2e63a4164c46ef30f8bca074acd",
+        "constant": false,
+        "min_relative": 4.722720146179199,
+        "max_relative": 583.4501953125,
+        "depth_sha256": "f0e9d3e06ea5bec74ddc96f5cfbf397743eaad6911954b91848d41e37c88660b"
+      },
+      {
+        "question_id": 70,
+        "rgb_path": "Placement/image/70.jpg",
+        "depth_path": "Placement/70.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "795fc1acc1341dc630eb5c46743c38c6806d0717aa3e7621e7f3c5e4b7bc082a",
+        "constant": false,
+        "min_relative": 3.5453414916992188,
+        "max_relative": 474.3878173828125,
+        "depth_sha256": "5d47ec0e5a6d84339305828b058fc19abdf47dd2a903382b1f26b6d74bd6769a"
+      },
+      {
+        "question_id": 71,
+        "rgb_path": "Placement/image/71.jpg",
+        "depth_path": "Placement/71.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "795fc1acc1341dc630eb5c46743c38c6806d0717aa3e7621e7f3c5e4b7bc082a",
+        "constant": false,
+        "min_relative": 3.5453414916992188,
+        "max_relative": 474.3878173828125,
+        "depth_sha256": "5d47ec0e5a6d84339305828b058fc19abdf47dd2a903382b1f26b6d74bd6769a"
+      },
+      {
+        "question_id": 72,
+        "rgb_path": "Placement/image/72.jpg",
+        "depth_path": "Placement/72.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 73,
+        "rgb_path": "Placement/image/73.jpg",
+        "depth_path": "Placement/73.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 74,
+        "rgb_path": "Placement/image/74.jpg",
+        "depth_path": "Placement/74.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 75,
+        "rgb_path": "Placement/image/75.jpg",
+        "depth_path": "Placement/75.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 76,
+        "rgb_path": "Placement/image/76.jpg",
+        "depth_path": "Placement/76.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 77,
+        "rgb_path": "Placement/image/77.jpg",
+        "depth_path": "Placement/77.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 78,
+        "rgb_path": "Placement/image/78.jpg",
+        "depth_path": "Placement/78.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 79,
+        "rgb_path": "Placement/image/79.jpg",
+        "depth_path": "Placement/79.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "01a1f4dd06d940e29f8e3af76d230a8b032c23720bf6595fc656b5eb821e8fbe",
+        "constant": false,
+        "min_relative": 21.661176681518555,
+        "max_relative": 527.8869018554688,
+        "depth_sha256": "5748e3bec9fec3f0e97856fc3aad2bb9df2bb54241dc7e7bf92780a4e12a39b5"
+      },
+      {
+        "question_id": 80,
+        "rgb_path": "Placement/image/80.jpg",
+        "depth_path": "Placement/80.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "01a1f4dd06d940e29f8e3af76d230a8b032c23720bf6595fc656b5eb821e8fbe",
+        "constant": false,
+        "min_relative": 21.661176681518555,
+        "max_relative": 527.8869018554688,
+        "depth_sha256": "5748e3bec9fec3f0e97856fc3aad2bb9df2bb54241dc7e7bf92780a4e12a39b5"
+      },
+      {
+        "question_id": 81,
+        "rgb_path": "Placement/image/81.jpg",
+        "depth_path": "Placement/81.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "b8cf2842dd34aff09feb94df70dfec582605f2f376662672bef7dc90cd223111",
+        "constant": false,
+        "min_relative": 0.05003271996974945,
+        "max_relative": 539.9955444335938,
+        "depth_sha256": "d41c7ae664703afa3edcadc22768d6ce4a89b121876b5a7d851ccb67c8f01c86"
+      },
+      {
+        "question_id": 82,
+        "rgb_path": "Placement/image/82.jpg",
+        "depth_path": "Placement/82.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "b8cf2842dd34aff09feb94df70dfec582605f2f376662672bef7dc90cd223111",
+        "constant": false,
+        "min_relative": 0.05003271996974945,
+        "max_relative": 539.9955444335938,
+        "depth_sha256": "d41c7ae664703afa3edcadc22768d6ce4a89b121876b5a7d851ccb67c8f01c86"
+      },
+      {
+        "question_id": 83,
+        "rgb_path": "Placement/image/83.jpg",
+        "depth_path": "Placement/83.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 84,
+        "rgb_path": "Placement/image/84.jpg",
+        "depth_path": "Placement/84.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 85,
+        "rgb_path": "Placement/image/85.jpg",
+        "depth_path": "Placement/85.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 86,
+        "rgb_path": "Placement/image/86.jpg",
+        "depth_path": "Placement/86.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 87,
+        "rgb_path": "Placement/image/87.jpg",
+        "depth_path": "Placement/87.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 88,
+        "rgb_path": "Placement/image/88.jpg",
+        "depth_path": "Placement/88.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 89,
+        "rgb_path": "Placement/image/89.jpg",
+        "depth_path": "Placement/89.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "503361a8c3733c9a1cd63c8ca45263a342b1c60e1959d980a539ee79e80bed13",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 512.5413208007812,
+        "depth_sha256": "b0dff74cfcc7cb173fba5d2299401ebcf2f95126769019c837bf354f1233cb95"
+      },
+      {
+        "question_id": 90,
+        "rgb_path": "Placement/image/90.jpg",
+        "depth_path": "Placement/90.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "503361a8c3733c9a1cd63c8ca45263a342b1c60e1959d980a539ee79e80bed13",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 512.5413208007812,
+        "depth_sha256": "b0dff74cfcc7cb173fba5d2299401ebcf2f95126769019c837bf354f1233cb95"
+      },
+      {
+        "question_id": 91,
+        "rgb_path": "Placement/image/91.jpg",
+        "depth_path": "Placement/91.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 92,
+        "rgb_path": "Placement/image/92.jpg",
+        "depth_path": "Placement/92.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 93,
+        "rgb_path": "Placement/image/93.jpg",
+        "depth_path": "Placement/93.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 94,
+        "rgb_path": "Placement/image/94.jpg",
+        "depth_path": "Placement/94.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "86b6423839e624ccc797eeea69d817c4ae64c199bf5b93039c2df250113758df",
+        "constant": false,
+        "min_relative": 29.0377140045166,
+        "max_relative": 536.3758544921875,
+        "depth_sha256": "6f44226d4517732f5d282bb7868a61486cfd68a99b0aacd7c5b7b8e75b5d98db"
+      },
+      {
+        "question_id": 95,
+        "rgb_path": "Placement/image/95.jpg",
+        "depth_path": "Placement/95.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "ab055f88bcf1965684c8bcf71668ce99fd0be5734455344f68c58742d717109b",
+        "constant": false,
+        "min_relative": 8.77143383026123,
+        "max_relative": 401.57257080078125,
+        "depth_sha256": "bcc11c1aacc29af466ce189014c3db43aa989b9528b6690f6eb333cacdbee418"
+      },
+      {
+        "question_id": 96,
+        "rgb_path": "Placement/image/96.jpg",
+        "depth_path": "Placement/96.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f4130594fe6cd9feebc06ae5fd8859f0e91a39298997a6065ddc1cd6adde9ddf",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 574.7574462890625,
+        "depth_sha256": "0824eb65b754ad86ab0c7d03ffc97229dc0147fa2130ecac4008d3518f035f57"
+      },
+      {
+        "question_id": 97,
+        "rgb_path": "Placement/image/97.jpg",
+        "depth_path": "Placement/97.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f4130594fe6cd9feebc06ae5fd8859f0e91a39298997a6065ddc1cd6adde9ddf",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 574.7574462890625,
+        "depth_sha256": "0824eb65b754ad86ab0c7d03ffc97229dc0147fa2130ecac4008d3518f035f57"
+      },
+      {
+        "question_id": 98,
+        "rgb_path": "Placement/image/98.jpg",
+        "depth_path": "Placement/98.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "037dbcdc0fe97c7d4e023afdb726daf7eca8e2559ea4393f511710220579ec36",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 571.7794189453125,
+        "depth_sha256": "2634a560187c4cdad0658de5a931ee34f7c0fff9c8edec36a44b7ba752ddd493"
+      },
+      {
+        "question_id": 99,
+        "rgb_path": "Placement/image/99.jpg",
+        "depth_path": "Placement/99.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "037dbcdc0fe97c7d4e023afdb726daf7eca8e2559ea4393f511710220579ec36",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 571.7794189453125,
+        "depth_sha256": "2634a560187c4cdad0658de5a931ee34f7c0fff9c8edec36a44b7ba752ddd493"
+      }
+    ],
+    "Unseen": [
+      {
+        "question_id": 0,
+        "rgb_path": "Unseen/image/0.png",
+        "depth_path": "Unseen/0.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 451.1789245605469,
+        "depth_sha256": "6bfef47d6709f9e2c31e86ea51b2249ab1f35233b387628422d3770a44a54e3a"
+      },
+      {
+        "question_id": 1,
+        "rgb_path": "Unseen/image/1.png",
+        "depth_path": "Unseen/1.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 451.1789245605469,
+        "depth_sha256": "6bfef47d6709f9e2c31e86ea51b2249ab1f35233b387628422d3770a44a54e3a"
+      },
+      {
+        "question_id": 2,
+        "rgb_path": "Unseen/image/2.png",
+        "depth_path": "Unseen/2.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 3,
+        "rgb_path": "Unseen/image/3.png",
+        "depth_path": "Unseen/3.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 4,
+        "rgb_path": "Unseen/image/4.png",
+        "depth_path": "Unseen/4.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 5,
+        "rgb_path": "Unseen/image/5.png",
+        "depth_path": "Unseen/5.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b1a4642d82fb8ee27df380b738634f42b2d0e0aa4265bb92a868ca5ba8c939ea",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 490.39111328125,
+        "depth_sha256": "4ae5a37ab86a24f7eea653b626d78b71470141b9542e3bbdc2871e4b1ddd8911"
+      },
+      {
+        "question_id": 6,
+        "rgb_path": "Unseen/image/6.png",
+        "depth_path": "Unseen/6.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "58e97246196ba80027960135c8240f7b66e4a5b2533cb510cce2172cfa45e71e",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 7,
+        "rgb_path": "Unseen/image/7.png",
+        "depth_path": "Unseen/7.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 8,
+        "rgb_path": "Unseen/image/8.png",
+        "depth_path": "Unseen/8.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "7122ab7c061afa99850bb1699337e54979075a8729d080e867a68f35a3446f57",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 703.943359375,
+        "depth_sha256": "dd58c2e7e596f37f6d5332b65f77418f74409f1c7fbd855fa89ead1265fb959d"
+      },
+      {
+        "question_id": 9,
+        "rgb_path": "Unseen/image/9.png",
+        "depth_path": "Unseen/9.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "d64c7fedd67aab0de393a70e98ca591eaab7dcf33a37d90d017df39be36e2466",
+        "constant": false,
+        "min_relative": 3.668283462524414,
+        "max_relative": 472.61566162109375,
+        "depth_sha256": "afce0b946669bd7d805c39ee6faf47b0694cf3de196c80ddbc68f6e028639046"
+      },
+      {
+        "question_id": 10,
+        "rgb_path": "Unseen/image/10.png",
+        "depth_path": "Unseen/10.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "896af19e9a71b2bd8a1d9e4c97c7e110ab18adc42ddbe847dc4e11388f8f3c1a",
+        "constant": false,
+        "min_relative": 27.671646118164062,
+        "max_relative": 328.1325988769531,
+        "depth_sha256": "c2733677d95a0caf8ff3ae3f3242ab119da4169f56ae2ffce658ddf200f98f72"
+      },
+      {
+        "question_id": 11,
+        "rgb_path": "Unseen/image/11.png",
+        "depth_path": "Unseen/11.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      },
+      {
+        "question_id": 12,
+        "rgb_path": "Unseen/image/12.png",
+        "depth_path": "Unseen/12.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "42b88992ca6f7a9835eec8d10df81cc2e4ef9eb07133eb561167243257e6943b",
+        "constant": false,
+        "min_relative": 40.24167251586914,
+        "max_relative": 359.3897399902344,
+        "depth_sha256": "717d94eea1590225cffedc71fbead7ca838aed34e0cbed7bb9cf2c52eadfbb2d"
+      },
+      {
+        "question_id": 13,
+        "rgb_path": "Unseen/image/13.png",
+        "depth_path": "Unseen/13.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "feffed87c2ddbf0f201621ee470e37cd9ba2507b6e2c1be39cd9b29ff8190150",
+        "constant": false,
+        "min_relative": 3.37839937210083,
+        "max_relative": 683.1071166992188,
+        "depth_sha256": "27a26921d0736c371434af2f97e30ebe975f9b1e8909a4c4b418e887a3201179"
+      },
+      {
+        "question_id": 14,
+        "rgb_path": "Unseen/image/14.png",
+        "depth_path": "Unseen/14.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "4acc199d988c07dcbce10acb9d04c81f7d243c1cbeeb4773a1422b06b4c2e925",
+        "constant": false,
+        "min_relative": 31.79005241394043,
+        "max_relative": 545.9287719726562,
+        "depth_sha256": "9597ff08b1765ebdae4f54a730449512b55b85b40b3b47a2431bc12c6fb748cb"
+      },
+      {
+        "question_id": 15,
+        "rgb_path": "Unseen/image/15.png",
+        "depth_path": "Unseen/15.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "f7ada29c97374fcfa73e04fff42d74c1556cc6c003ef2cbc57ba345a22f1e9de",
+        "constant": false,
+        "min_relative": 5.647209644317627,
+        "max_relative": 458.4073181152344,
+        "depth_sha256": "1c5112b4760c0dd8f4e8438f2d5aa6e6f9c69664a55edc5d84f72680e76fe19d"
+      },
+      {
+        "question_id": 16,
+        "rgb_path": "Unseen/image/16.png",
+        "depth_path": "Unseen/16.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1901c8d051b0c806a0582f20f03ae7d6c8863b0cce0000df3387b658b831cbbe",
+        "constant": false,
+        "min_relative": 6.175970077514648,
+        "max_relative": 606.044921875,
+        "depth_sha256": "b0803cf897d8189ffa1e21ea203bf5ac8f044c45f5c9da8eedc4ecb2fe0d8364"
+      },
+      {
+        "question_id": 17,
+        "rgb_path": "Unseen/image/17.png",
+        "depth_path": "Unseen/17.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5f5234515b4de3f585f866e0e5e1146881083e61d1cb58de7cbac9dc2458962b",
+        "constant": false,
+        "min_relative": 2.9439899921417236,
+        "max_relative": 593.4734497070312,
+        "depth_sha256": "b254d13e481d76de3061a706dd53a4cb2b3e7c3e6b69252d249ec40d190f5699"
+      },
+      {
+        "question_id": 18,
+        "rgb_path": "Unseen/image/18.png",
+        "depth_path": "Unseen/18.png",
+        "size_wh": [
+          384,
+          512
+        ],
+        "rgb_sha256": "7122ab7c061afa99850bb1699337e54979075a8729d080e867a68f35a3446f57",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 703.943359375,
+        "depth_sha256": "dd58c2e7e596f37f6d5332b65f77418f74409f1c7fbd855fa89ead1265fb959d"
+      },
+      {
+        "question_id": 19,
+        "rgb_path": "Unseen/image/19.png",
+        "depth_path": "Unseen/19.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      },
+      {
+        "question_id": 20,
+        "rgb_path": "Unseen/image/20.png",
+        "depth_path": "Unseen/20.png",
+        "size_wh": [
+          512,
+          384
+        ],
+        "rgb_sha256": "4872bbc6c9f3b9e3b5d6829d7b383185fbc90985313a1dbb0c106ecd8e7f6465",
+        "constant": false,
+        "min_relative": 30.614538192749023,
+        "max_relative": 393.9953918457031,
+        "depth_sha256": "2609d5bcfe34f3a785af2c6fcaca96875ca6c774e7f3e85e2a7570cf26f00be9"
+      },
+      {
+        "question_id": 21,
+        "rgb_path": "Unseen/image/21.png",
+        "depth_path": "Unseen/21.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39",
+        "constant": false,
+        "min_relative": 10.189583778381348,
+        "max_relative": 749.85986328125,
+        "depth_sha256": "dc92aa8a926f9215bb01d676e23fee3823756956eb6b5304eaad04da57c8c7e0"
+      },
+      {
+        "question_id": 22,
+        "rgb_path": "Unseen/image/22.png",
+        "depth_path": "Unseen/22.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 23,
+        "rgb_path": "Unseen/image/23.png",
+        "depth_path": "Unseen/23.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 24,
+        "rgb_path": "Unseen/image/24.png",
+        "depth_path": "Unseen/24.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "7e16187ff1504ef1efa72e8a1ae1df0db4c9535fa9107beefd982dbca5dcbd88",
+        "constant": false,
+        "min_relative": 26.03169822692871,
+        "max_relative": 457.97271728515625,
+        "depth_sha256": "6e641e3d0cf6fafdbb9872ed111f0e717c2eabdd6a8b38d7d5f0787743b5875b"
+      },
+      {
+        "question_id": 25,
+        "rgb_path": "Unseen/image/25.png",
+        "depth_path": "Unseen/25.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "e76bc0665af58db7eb241c4386d8b93c3f8e007ca4e4fdd5179794a1002a55db",
+        "constant": false,
+        "min_relative": 13.374236106872559,
+        "max_relative": 611.2871704101562,
+        "depth_sha256": "83d3e4ecf81f2ae801841d66818cc17f562fc09aecf42403cdb3f14c99948e75"
+      },
+      {
+        "question_id": 26,
+        "rgb_path": "Unseen/image/26.png",
+        "depth_path": "Unseen/26.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b5a8706a2bc89c3df23ae79a51bf1ff2e4c5d4cae90b6aa81fe0cb792d0d7dc2",
+        "constant": false,
+        "min_relative": 5.3852410316467285,
+        "max_relative": 731.8561401367188,
+        "depth_sha256": "0d22570a8e663c2248f4ff44788992dd9b2b79c9dcdbb32238efdfb304c44b28"
+      },
+      {
+        "question_id": 27,
+        "rgb_path": "Unseen/image/27.png",
+        "depth_path": "Unseen/27.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "b5a8706a2bc89c3df23ae79a51bf1ff2e4c5d4cae90b6aa81fe0cb792d0d7dc2",
+        "constant": false,
+        "min_relative": 5.3852410316467285,
+        "max_relative": 731.8561401367188,
+        "depth_sha256": "0d22570a8e663c2248f4ff44788992dd9b2b79c9dcdbb32238efdfb304c44b28"
+      },
+      {
+        "question_id": 28,
+        "rgb_path": "Unseen/image/28.png",
+        "depth_path": "Unseen/28.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 29,
+        "rgb_path": "Unseen/image/29.png",
+        "depth_path": "Unseen/29.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 30,
+        "rgb_path": "Unseen/image/30.png",
+        "depth_path": "Unseen/30.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 31,
+        "rgb_path": "Unseen/image/31.png",
+        "depth_path": "Unseen/31.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 32,
+        "rgb_path": "Unseen/image/32.png",
+        "depth_path": "Unseen/32.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "e4f13e8b23f65eca0727832016bd4daf90dc8c0578c4a094efd9dada45716d0b",
+        "constant": false,
+        "min_relative": 3.9171862602233887,
+        "max_relative": 667.7957153320312,
+        "depth_sha256": "03ae05bb5fe98c8461f69a4faf3cff24dedcc712e41d38c58dbb91276184d6c8"
+      },
+      {
+        "question_id": 33,
+        "rgb_path": "Unseen/image/33.png",
+        "depth_path": "Unseen/33.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "4bda1c7819c4dcca08b142333ea7d66af92e3adf69b6152c19bc7b2b4fa67b23",
+        "constant": false,
+        "min_relative": 9.41259765625,
+        "max_relative": 530.8951416015625,
+        "depth_sha256": "583d6175da60919d4c7e6b202bdae01a1bacea40b39af2b97f0e40c71d064312"
+      },
+      {
+        "question_id": 34,
+        "rgb_path": "Unseen/image/34.png",
+        "depth_path": "Unseen/34.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 35,
+        "rgb_path": "Unseen/image/35.png",
+        "depth_path": "Unseen/35.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 36,
+        "rgb_path": "Unseen/image/36.png",
+        "depth_path": "Unseen/36.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 37,
+        "rgb_path": "Unseen/image/37.png",
+        "depth_path": "Unseen/37.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "898a4650f363ce7c7ca1fced3cfd3dc8b3407a77941b6d7c9a0d8fff4d3fcb19",
+        "constant": false,
+        "min_relative": 15.630824089050293,
+        "max_relative": 439.7485656738281,
+        "depth_sha256": "5788a31ed592690c3c21f373a370ec3dc638a666318de000a62942f21f21a469"
+      },
+      {
+        "question_id": 38,
+        "rgb_path": "Unseen/image/38.png",
+        "depth_path": "Unseen/38.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "caf9fcb710461c3b02011baa4ecdfcc7dc8b0513d73a8c72dbba14075ea9e04f",
+        "constant": false,
+        "min_relative": 21.253616333007812,
+        "max_relative": 377.0638122558594,
+        "depth_sha256": "5d7550c757ba79c95c3dc70bc8b2454db01c921b9a08e3bc1b417a2361fec89f"
+      },
+      {
+        "question_id": 39,
+        "rgb_path": "Unseen/image/39.png",
+        "depth_path": "Unseen/39.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9201b2827619fbf436b3765b850207b82a684488eec977890792565705a7a605",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 414.5652160644531,
+        "depth_sha256": "010ea82abc5336a4f8e02eec68581f6b8b13cc5ccf9a95bcf06ec7fd56775eb5"
+      },
+      {
+        "question_id": 40,
+        "rgb_path": "Unseen/image/40.png",
+        "depth_path": "Unseen/40.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "9201b2827619fbf436b3765b850207b82a684488eec977890792565705a7a605",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 414.5652160644531,
+        "depth_sha256": "010ea82abc5336a4f8e02eec68581f6b8b13cc5ccf9a95bcf06ec7fd56775eb5"
+      },
+      {
+        "question_id": 41,
+        "rgb_path": "Unseen/image/41.png",
+        "depth_path": "Unseen/41.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "3948eea66b921a56e3f5477755d8fc4f268f641e09f05acfa885ca95b9147858",
+        "constant": false,
+        "min_relative": 23.80531883239746,
+        "max_relative": 568.3461303710938,
+        "depth_sha256": "437edbd0120659355ccffb50b9b606ec036cc5514df9ffe5273eae45c7277205"
+      },
+      {
+        "question_id": 42,
+        "rgb_path": "Unseen/image/42.png",
+        "depth_path": "Unseen/42.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 43,
+        "rgb_path": "Unseen/image/43.png",
+        "depth_path": "Unseen/43.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "c5de11d3a8f0450c2e31c60ab8f3e1e1965ed24ec2b42dacf639a1aeb8fb28aa",
+        "constant": false,
+        "min_relative": 16.006385803222656,
+        "max_relative": 972.7811279296875,
+        "depth_sha256": "c225bc98116b7b31e4da15100d5ebeb3bf43fdfac67f0f8ffff55da96fc82151"
+      },
+      {
+        "question_id": 44,
+        "rgb_path": "Unseen/image/44.png",
+        "depth_path": "Unseen/44.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 45,
+        "rgb_path": "Unseen/image/45.png",
+        "depth_path": "Unseen/45.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "def333eb61205d32e0d34790e8a8e8f3d50d77e541fe5919f6eebb3b65b50bb3",
+        "constant": false,
+        "min_relative": 4.129929542541504,
+        "max_relative": 590.023681640625,
+        "depth_sha256": "048ec8cd17d022688dcaf9a60a35321a8ee69624887364a29abfe4f598acd7d7"
+      },
+      {
+        "question_id": 46,
+        "rgb_path": "Unseen/image/46.png",
+        "depth_path": "Unseen/46.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "bef14515a65caeaf74fe52be65ba16c3afd5218215e40267a305a88fe4070e45",
+        "constant": false,
+        "min_relative": 3.162444591522217,
+        "max_relative": 441.53875732421875,
+        "depth_sha256": "bc12bfe3807c53759dcebfed528be3d0d9006f8e1860be9cc0f14af9d24d8cc9"
+      },
+      {
+        "question_id": 47,
+        "rgb_path": "Unseen/image/47.png",
+        "depth_path": "Unseen/47.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "2d66a2900660f123bf9e37dda6b8e78d807a8dd79a696e94aa232bdf0441ad95",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 48,
+        "rgb_path": "Unseen/image/48.png",
+        "depth_path": "Unseen/48.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "c67a0953e889d994947ca51d606d24f51e01c5e4013717ef1ff828a3611c40b6",
+        "constant": false,
+        "min_relative": 39.636226654052734,
+        "max_relative": 341.0191955566406,
+        "depth_sha256": "9c4528ba41b303ed42a2fcc51b66d90a3ccfc693b6ffc3adb2964161893ec007"
+      },
+      {
+        "question_id": 49,
+        "rgb_path": "Unseen/image/49.png",
+        "depth_path": "Unseen/49.png",
+        "size_wh": [
+          480,
+          640
+        ],
+        "rgb_sha256": "5eabdb6141a1c0b1ac6608a6bd13c17eb8137ec1c7543c7568eab6f9cae42157",
+        "constant": false,
+        "min_relative": 19.92139434814453,
+        "max_relative": 409.7618408203125,
+        "depth_sha256": "700a17e7f8b666838ffc0470ff21b2bd1af4f6b30191231ceb9c7c348a5dbe95"
+      },
+      {
+        "question_id": 50,
+        "rgb_path": "Unseen/image/50.png",
+        "depth_path": "Unseen/50.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "795fc1acc1341dc630eb5c46743c38c6806d0717aa3e7621e7f3c5e4b7bc082a",
+        "constant": false,
+        "min_relative": 3.5453414916992188,
+        "max_relative": 474.3878173828125,
+        "depth_sha256": "5d47ec0e5a6d84339305828b058fc19abdf47dd2a903382b1f26b6d74bd6769a"
+      },
+      {
+        "question_id": 51,
+        "rgb_path": "Unseen/image/51.png",
+        "depth_path": "Unseen/51.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "795fc1acc1341dc630eb5c46743c38c6806d0717aa3e7621e7f3c5e4b7bc082a",
+        "constant": false,
+        "min_relative": 3.5453414916992188,
+        "max_relative": 474.3878173828125,
+        "depth_sha256": "5d47ec0e5a6d84339305828b058fc19abdf47dd2a903382b1f26b6d74bd6769a"
+      },
+      {
+        "question_id": 52,
+        "rgb_path": "Unseen/image/52.png",
+        "depth_path": "Unseen/52.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 53,
+        "rgb_path": "Unseen/image/53.png",
+        "depth_path": "Unseen/53.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 54,
+        "rgb_path": "Unseen/image/54.png",
+        "depth_path": "Unseen/54.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "1afed696b9d856ff1919b810a31c47542022c33fb15d9f9fe26b54d3d9668bec",
+        "constant": false,
+        "min_relative": 20.625659942626953,
+        "max_relative": 495.3140869140625,
+        "depth_sha256": "cac6c61781f2cb54c3454503a282ec7c058dca4611fff5ad7f59bee060d36155"
+      },
+      {
+        "question_id": 55,
+        "rgb_path": "Unseen/image/55.png",
+        "depth_path": "Unseen/55.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 56,
+        "rgb_path": "Unseen/image/56.png",
+        "depth_path": "Unseen/56.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 57,
+        "rgb_path": "Unseen/image/57.png",
+        "depth_path": "Unseen/57.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 58,
+        "rgb_path": "Unseen/image/58.png",
+        "depth_path": "Unseen/58.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "87c1c57a067d42472a5303ccc113825d450fbee332f9abcd4e4e9f726d6e7223",
+        "constant": false,
+        "min_relative": 25.920875549316406,
+        "max_relative": 366.2933044433594,
+        "depth_sha256": "b356b25254d5ea52d76963302c2074cb6364e915c7c1f2ccfac06e63e6dc81f8"
+      },
+      {
+        "question_id": 59,
+        "rgb_path": "Unseen/image/59.png",
+        "depth_path": "Unseen/59.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "01a1f4dd06d940e29f8e3af76d230a8b032c23720bf6595fc656b5eb821e8fbe",
+        "constant": false,
+        "min_relative": 21.661176681518555,
+        "max_relative": 527.8869018554688,
+        "depth_sha256": "5748e3bec9fec3f0e97856fc3aad2bb9df2bb54241dc7e7bf92780a4e12a39b5"
+      },
+      {
+        "question_id": 60,
+        "rgb_path": "Unseen/image/60.png",
+        "depth_path": "Unseen/60.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "01a1f4dd06d940e29f8e3af76d230a8b032c23720bf6595fc656b5eb821e8fbe",
+        "constant": false,
+        "min_relative": 21.661176681518555,
+        "max_relative": 527.8869018554688,
+        "depth_sha256": "5748e3bec9fec3f0e97856fc3aad2bb9df2bb54241dc7e7bf92780a4e12a39b5"
+      },
+      {
+        "question_id": 61,
+        "rgb_path": "Unseen/image/61.png",
+        "depth_path": "Unseen/61.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "b8cf2842dd34aff09feb94df70dfec582605f2f376662672bef7dc90cd223111",
+        "constant": false,
+        "min_relative": 0.05003271996974945,
+        "max_relative": 539.9955444335938,
+        "depth_sha256": "d41c7ae664703afa3edcadc22768d6ce4a89b121876b5a7d851ccb67c8f01c86"
+      },
+      {
+        "question_id": 62,
+        "rgb_path": "Unseen/image/62.png",
+        "depth_path": "Unseen/62.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 63,
+        "rgb_path": "Unseen/image/63.png",
+        "depth_path": "Unseen/63.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 64,
+        "rgb_path": "Unseen/image/64.png",
+        "depth_path": "Unseen/64.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d60b5726bfbc1ff4d52c295873de3ed497ad3267f124144133cf8e356091ed46",
+        "constant": false,
+        "min_relative": 28.720623016357422,
+        "max_relative": 530.8500366210938,
+        "depth_sha256": "28a0bc7e4dd1ec58edafbaeac61115093c63cdaf77de04cb0a5f297205554ab5"
+      },
+      {
+        "question_id": 65,
+        "rgb_path": "Unseen/image/65.png",
+        "depth_path": "Unseen/65.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 66,
+        "rgb_path": "Unseen/image/66.png",
+        "depth_path": "Unseen/66.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 67,
+        "rgb_path": "Unseen/image/67.png",
+        "depth_path": "Unseen/67.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "34db7fda6ef5a2f3208a5e346f41f40aa48e08b7f1b1d6870603d91cd685380f",
+        "constant": false,
+        "min_relative": 0.5443887114524841,
+        "max_relative": 521.2302856445312,
+        "depth_sha256": "72dd8f65ac3fe1e0457da4c173dcab9df3fc2aa0a1a16f9e1a5b475a56798eda"
+      },
+      {
+        "question_id": 68,
+        "rgb_path": "Unseen/image/68.png",
+        "depth_path": "Unseen/68.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "503361a8c3733c9a1cd63c8ca45263a342b1c60e1959d980a539ee79e80bed13",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 512.5413208007812,
+        "depth_sha256": "b0dff74cfcc7cb173fba5d2299401ebcf2f95126769019c837bf354f1233cb95"
+      },
+      {
+        "question_id": 69,
+        "rgb_path": "Unseen/image/69.png",
+        "depth_path": "Unseen/69.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "503361a8c3733c9a1cd63c8ca45263a342b1c60e1959d980a539ee79e80bed13",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 512.5413208007812,
+        "depth_sha256": "b0dff74cfcc7cb173fba5d2299401ebcf2f95126769019c837bf354f1233cb95"
+      },
+      {
+        "question_id": 70,
+        "rgb_path": "Unseen/image/70.png",
+        "depth_path": "Unseen/70.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 71,
+        "rgb_path": "Unseen/image/71.png",
+        "depth_path": "Unseen/71.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 72,
+        "rgb_path": "Unseen/image/72.png",
+        "depth_path": "Unseen/72.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "d514f633e7cac7b3af2b674ba6b6aa7dd996630f9201e00a53fa05cf923c10a3",
+        "constant": false,
+        "min_relative": 6.8082475662231445,
+        "max_relative": 503.19073486328125,
+        "depth_sha256": "578e222183f1c9873aa1df3505905e54fe3f831894910344e76ec875686ceba0"
+      },
+      {
+        "question_id": 73,
+        "rgb_path": "Unseen/image/73.png",
+        "depth_path": "Unseen/73.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "86b6423839e624ccc797eeea69d817c4ae64c199bf5b93039c2df250113758df",
+        "constant": false,
+        "min_relative": 29.0377140045166,
+        "max_relative": 536.3758544921875,
+        "depth_sha256": "6f44226d4517732f5d282bb7868a61486cfd68a99b0aacd7c5b7b8e75b5d98db"
+      },
+      {
+        "question_id": 74,
+        "rgb_path": "Unseen/image/74.png",
+        "depth_path": "Unseen/74.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "ab055f88bcf1965684c8bcf71668ce99fd0be5734455344f68c58742d717109b",
+        "constant": false,
+        "min_relative": 8.77143383026123,
+        "max_relative": 401.57257080078125,
+        "depth_sha256": "bcc11c1aacc29af466ce189014c3db43aa989b9528b6690f6eb333cacdbee418"
+      },
+      {
+        "question_id": 75,
+        "rgb_path": "Unseen/image/75.png",
+        "depth_path": "Unseen/75.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "037dbcdc0fe97c7d4e023afdb726daf7eca8e2559ea4393f511710220579ec36",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 571.7794189453125,
+        "depth_sha256": "2634a560187c4cdad0658de5a931ee34f7c0fff9c8edec36a44b7ba752ddd493"
+      },
+      {
+        "question_id": 76,
+        "rgb_path": "Unseen/image/76.png",
+        "depth_path": "Unseen/76.png",
+        "size_wh": [
+          640,
+          480
+        ],
+        "rgb_sha256": "037dbcdc0fe97c7d4e023afdb726daf7eca8e2559ea4393f511710220579ec36",
+        "constant": false,
+        "min_relative": 0.0,
+        "max_relative": 571.7794189453125,
+        "depth_sha256": "2634a560187c4cdad0658de5a931ee34f7c0fff9c8edec36a44b7ba752ddd493"
+      }
+    ]
+  },
+  "constant_depth_count": 0,
+  "peak_torch_cuda_reserved_gib": 2.142578125,
+  "elapsed_s": 100.402923579
+}

@@ -1,0 +1,276 @@
+{
+  "checkpoint_sha256": {
+    "clean-trained": "4e24e870711965f411459410f931cc3e9b729b44c1a03ee5d4d5db7293cb5881",
+    "noise-trained": "eb33ca18da51a6b4453557f87eedc00bde0ad17ace185dbdc4bd6ab04cba79d7"
+  },
+  "groups": {
+    "Location": {
+      "sample_count": 100,
+      "conditions": {
+        "clean-trained": {
+          "original-depth": {
+            "accuracy": "0.5000",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-original-depth/Location-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 50,
+            "fixed_denominator": 0.5,
+            "model_calls": 99,
+            "exact_input_reuses": 1
+          },
+          "perturbed-depth": {
+            "accuracy": "0.4800",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-perturbed-depth/Location-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 48,
+            "fixed_denominator": 0.48,
+            "model_calls": 99,
+            "exact_input_reuses": 1
+          }
+        },
+        "noise-trained": {
+          "original-depth": {
+            "accuracy": "0.5000",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-original-depth/Location-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 50,
+            "fixed_denominator": 0.5,
+            "model_calls": 99,
+            "exact_input_reuses": 1
+          },
+          "perturbed-depth": {
+            "accuracy": "0.4900",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-perturbed-depth/Location-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 49,
+            "fixed_denominator": 0.49,
+            "model_calls": 99,
+            "exact_input_reuses": 1
+          }
+        }
+      },
+      "deltas": {
+        "noise_training_on_original": {
+          "delta_official": "+0.0000",
+          "up": 0,
+          "down": 0,
+          "same": 100,
+          "paired_count": 100
+        },
+        "noise_training_on_perturbed": {
+          "delta_official": "+0.0100",
+          "up": 1,
+          "down": 0,
+          "same": 99,
+          "paired_count": 100
+        },
+        "dropout_for_clean_trained": {
+          "delta_official": "-0.0200",
+          "up": 0,
+          "down": 2,
+          "same": 98,
+          "paired_count": 100
+        },
+        "dropout_for_noise_trained": {
+          "delta_official": "-0.0100",
+          "up": 0,
+          "down": 1,
+          "same": 99,
+          "paired_count": 100
+        }
+      },
+      "comparison_file": "comparisons/R07/Location.jsonl",
+      "comparison_sha256": "ef2b835587418254200ce469c3c8a7c5eb0d88fd6c330e9a024f1c83c8bcd6c1"
+    },
+    "Placement": {
+      "sample_count": 100,
+      "conditions": {
+        "clean-trained": {
+          "original-depth": {
+            "accuracy": "0.5000",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-original-depth/Placement-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 50,
+            "fixed_denominator": 0.5,
+            "model_calls": 100,
+            "exact_input_reuses": 0
+          },
+          "perturbed-depth": {
+            "accuracy": "0.5000",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-perturbed-depth/Placement-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 50,
+            "fixed_denominator": 0.5,
+            "model_calls": 100,
+            "exact_input_reuses": 0
+          }
+        },
+        "noise-trained": {
+          "original-depth": {
+            "accuracy": "0.5100",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-original-depth/Placement-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 51,
+            "fixed_denominator": 0.51,
+            "model_calls": 100,
+            "exact_input_reuses": 0
+          },
+          "perturbed-depth": {
+            "accuracy": "0.5000",
+            "evaluated": 100,
+            "total": 100,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-perturbed-depth/Placement-official-score.txt",
+            "valid_outputs": 100,
+            "parse_errors": 0,
+            "mask_hit_questions": 50,
+            "fixed_denominator": 0.5,
+            "model_calls": 100,
+            "exact_input_reuses": 0
+          }
+        }
+      },
+      "deltas": {
+        "noise_training_on_original": {
+          "delta_official": "+0.0100",
+          "up": 1,
+          "down": 0,
+          "same": 99,
+          "paired_count": 100
+        },
+        "noise_training_on_perturbed": {
+          "delta_official": "+0.0000",
+          "up": 0,
+          "down": 0,
+          "same": 100,
+          "paired_count": 100
+        },
+        "dropout_for_clean_trained": {
+          "delta_official": "+0.0000",
+          "up": 1,
+          "down": 1,
+          "same": 98,
+          "paired_count": 100
+        },
+        "dropout_for_noise_trained": {
+          "delta_official": "-0.0100",
+          "up": 1,
+          "down": 2,
+          "same": 97,
+          "paired_count": 100
+        }
+      },
+      "comparison_file": "comparisons/R07/Placement.jsonl",
+      "comparison_sha256": "12e82db567706d67d84d42d1b32cafb7f3d70a4f28bd838f6a44abb085733b58"
+    },
+    "Unseen": {
+      "sample_count": 77,
+      "conditions": {
+        "clean-trained": {
+          "original-depth": {
+            "accuracy": "0.4286",
+            "evaluated": 77,
+            "total": 77,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-original-depth/Unseen-official-score.txt",
+            "valid_outputs": 77,
+            "parse_errors": 0,
+            "mask_hit_questions": 33,
+            "fixed_denominator": 0.42857142857142855,
+            "model_calls": 0,
+            "exact_input_reuses": 77
+          },
+          "perturbed-depth": {
+            "accuracy": "0.4416",
+            "evaluated": 77,
+            "total": 77,
+            "score_path": "predictions/RoboRefer-R07-clean-trained-perturbed-depth/Unseen-official-score.txt",
+            "valid_outputs": 77,
+            "parse_errors": 0,
+            "mask_hit_questions": 34,
+            "fixed_denominator": 0.44155844155844154,
+            "model_calls": 0,
+            "exact_input_reuses": 77
+          }
+        },
+        "noise-trained": {
+          "original-depth": {
+            "accuracy": "0.4286",
+            "evaluated": 77,
+            "total": 77,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-original-depth/Unseen-official-score.txt",
+            "valid_outputs": 77,
+            "parse_errors": 0,
+            "mask_hit_questions": 33,
+            "fixed_denominator": 0.42857142857142855,
+            "model_calls": 0,
+            "exact_input_reuses": 77
+          },
+          "perturbed-depth": {
+            "accuracy": "0.4416",
+            "evaluated": 77,
+            "total": 77,
+            "score_path": "predictions/RoboRefer-R07-noise-trained-perturbed-depth/Unseen-official-score.txt",
+            "valid_outputs": 77,
+            "parse_errors": 0,
+            "mask_hit_questions": 34,
+            "fixed_denominator": 0.44155844155844154,
+            "model_calls": 0,
+            "exact_input_reuses": 77
+          }
+        }
+      },
+      "deltas": {
+        "noise_training_on_original": {
+          "delta_official": "+0.0000",
+          "up": 0,
+          "down": 0,
+          "same": 77,
+          "paired_count": 77
+        },
+        "noise_training_on_perturbed": {
+          "delta_official": "+0.0000",
+          "up": 0,
+          "down": 0,
+          "same": 77,
+          "paired_count": 77
+        },
+        "dropout_for_clean_trained": {
+          "delta_official": "+0.0130",
+          "up": 1,
+          "down": 0,
+          "same": 76,
+          "paired_count": 77
+        },
+        "dropout_for_noise_trained": {
+          "delta_official": "+0.0130",
+          "up": 1,
+          "down": 0,
+          "same": 76,
+          "paired_count": 77
+        }
+      },
+      "comparison_file": "comparisons/R07/Unseen.jsonl",
+      "comparison_sha256": "629759ae2cfa7b5d50416423bdaf7be231e223b94203cc1a0d9bf5696303f147"
+    }
+  },
+  "failure_case_count": 4
+}

@@ -1,0 +1,239 @@
+{
+  "scorer": "RoboRefer/Evaluation/summarize_acc.py",
+  "scores": [
+    {
+      "run": "RoboRefer-R02-RGB-first5",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R02-RGB-first5/Location.jsonl",
+      "sha256": "6eaed776d2fc8814efa50b824cf67a98d57b63cff17097084cdfa195631baf3a",
+      "accuracy": "0.4000",
+      "evaluated": 5,
+      "total": 5
+    },
+    {
+      "run": "RoboRefer-R03-RGB",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R03-RGB/Location.jsonl",
+      "sha256": "7f1273b488786c006aa062be4ee4b78b6cfec626538f588766ecd26d052b20d5",
+      "accuracy": "0.5100",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R03-RGB",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R03-RGB/Placement.jsonl",
+      "sha256": "ba27a360b1a264042e3219e027638f4235e1eed7b9c60d935e9b853ce1c48d7e",
+      "accuracy": "0.4900",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R03-RGB",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R03-RGB/Unseen.jsonl",
+      "sha256": "bdae6c27f050fe28a816439fd20afa6d6d384d3ea9eacebfe9826480ab054673",
+      "accuracy": "0.3896",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R04-RGB-D",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R04-RGB-D/Location.jsonl",
+      "sha256": "6a1c92d628ae859d64a5d8be16e5116d12e94b6d7d1cb2b8d3a1589308927981",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R04-RGB-D",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R04-RGB-D/Placement.jsonl",
+      "sha256": "d3d9db04cce8d7e70cf3b2be535a8526a340dda533a86f7ba9a637bc39815387",
+      "accuracy": "0.5100",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R04-RGB-D",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R04-RGB-D/Unseen.jsonl",
+      "sha256": "2b96c65feefe1f215f3ed7eb8e1099da211c8e2721ed215fcf16235b908a66dd",
+      "accuracy": "0.4286",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R05-RGB-D-first5",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R05-RGB-D-first5/Location.jsonl",
+      "sha256": "718e8e1d64ea6bd8d00ebe4d2b7d1598ceaa36d0b6dac3b72c44431dc353659e",
+      "accuracy": "0.6000",
+      "evaluated": 5,
+      "total": 5
+    },
+    {
+      "run": "RoboRefer-R06-RGB-D",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R06-RGB-D/Location.jsonl",
+      "sha256": "3881c860fb6cc58acdc6daa6d281f5f7deba094781b0dfc0823cd0bcd93c1e36",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R06-RGB-D",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R06-RGB-D/Placement.jsonl",
+      "sha256": "422539eedd5eb3eea048fefcff2f60930c76bd199a9400bdefa9c1649ae7fb94",
+      "accuracy": "0.5100",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R06-RGB-D",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R06-RGB-D/Unseen.jsonl",
+      "sha256": "5e6c48be7430ed8397ce04ed17b7d6c9582990893622fbb41ebc9f64fc83d240",
+      "accuracy": "0.4286",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R06-RGB",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R06-RGB/Location.jsonl",
+      "sha256": "a02c0147c3eb5525793b358c175a1dad0c0f706c45f4015eff38e89589b6efba",
+      "accuracy": "0.5100",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R06-RGB",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R06-RGB/Placement.jsonl",
+      "sha256": "9fae2ee81ea6647e294778f93fdf5508f63d604492ae62426e50015de2f2f2b6",
+      "accuracy": "0.4900",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R06-RGB",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R06-RGB/Unseen.jsonl",
+      "sha256": "3eb0133ec6d1a5e4e89f0d93bb8a348c6d4225b104212b6316cea645a71c2adf",
+      "accuracy": "0.3896",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-original-depth",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-original-depth/Location.jsonl",
+      "sha256": "111e732367d1744f12d43cfb7991bbb017f8b0032a35e4971b031df42d98b808",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-original-depth",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-original-depth/Placement.jsonl",
+      "sha256": "b411b263a042630f2dc745cfbf190fc81640037fd7621c551c721c1bec0501fe",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-original-depth",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-original-depth/Unseen.jsonl",
+      "sha256": "6d5a4ff9a3a77c3464a76bf49e1b642330d2e0c11ff908b01d2cbf065d41321e",
+      "accuracy": "0.4286",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-perturbed-depth",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-perturbed-depth/Location.jsonl",
+      "sha256": "dd87882315922fe320c665eed2f8b9ca49dc9ed16c5e7a2604f6bf1057e03e4f",
+      "accuracy": "0.4800",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-perturbed-depth",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-perturbed-depth/Placement.jsonl",
+      "sha256": "72a164590c7f788be9bd8214cdca2ad5a3d036bd4608b70d283da1c7645f45b8",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-clean-trained-perturbed-depth",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R07-clean-trained-perturbed-depth/Unseen.jsonl",
+      "sha256": "61b4da406143d51ccda030e007fc14bc021971d4202e90455db08f2e46a1c291",
+      "accuracy": "0.4416",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-original-depth",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-original-depth/Location.jsonl",
+      "sha256": "ff4a618cf0b35fe6dafcc1beeb10e996e4aba21fe403348ef9504afbdcbfe575",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-original-depth",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-original-depth/Placement.jsonl",
+      "sha256": "e8beaa93586192e43084f08a2bbcfd0517ffb5dbabf7e826d91b79fcd7997dee",
+      "accuracy": "0.5100",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-original-depth",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-original-depth/Unseen.jsonl",
+      "sha256": "d45f90e7b5e83e401ceb3491d30b6e3ba760c0a2758d389cbbe7518d76658f63",
+      "accuracy": "0.4286",
+      "evaluated": 77,
+      "total": 77
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-perturbed-depth",
+      "task": "Location",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-perturbed-depth/Location.jsonl",
+      "sha256": "b1b1b666a85b56db20dc8def8a5438ac813029b405173da63aae60337f79f23f",
+      "accuracy": "0.4900",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-perturbed-depth",
+      "task": "Placement",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-perturbed-depth/Placement.jsonl",
+      "sha256": "0425e877da834e24305568ce7edfc607fb5b648d21d415497a06b2ac31f5abbf",
+      "accuracy": "0.5000",
+      "evaluated": 100,
+      "total": 100
+    },
+    {
+      "run": "RoboRefer-R07-noise-trained-perturbed-depth",
+      "task": "Unseen",
+      "predictions": "results/predictions/RoboRefer-R07-noise-trained-perturbed-depth/Unseen.jsonl",
+      "sha256": "f6b10edc89eaa598abcce41b6099eab38a1fcec3100547e73241d0b02ef0c387",
+      "accuracy": "0.4416",
+      "evaluated": 77,
+      "total": 77
+    }
+  ]
+}

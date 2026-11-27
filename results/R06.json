@@ -1,0 +1,284 @@
+{
+  "selected_candidate": "lr5e-5-s50",
+  "checkpoint_projector_sha256": "cbaeb7d5f7fc4e2b15164988e5c61ab250e4fc13b105cf4c836f6c2542442724",
+  "groups": {
+    "Location": {
+      "total": 100,
+      "comparison": "comparisons/R06/Location.jsonl",
+      "rgb-depth": {
+        "before": {
+          "accuracy": "0.5000",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R04-RGB-D/Location-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 50,
+          "accuracy_fixed_denominator": 0.5
+        },
+        "after": {
+          "accuracy": "0.5000",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R06-RGB-D/Location-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 50,
+          "accuracy_fixed_denominator": 0.5
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 97,
+        "exact_coordinate_matches": 97,
+        "direct_generations": 99,
+        "exact_input_reuses": 1,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB-D/Location.jsonl"
+      },
+      "rgb": {
+        "before": {
+          "accuracy": "0.5100",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R03-RGB/Location-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 51,
+          "accuracy_fixed_denominator": 0.51
+        },
+        "after": {
+          "accuracy": "0.5100",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R06-RGB/Location-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 51,
+          "accuracy_fixed_denominator": 0.51
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 100,
+        "exact_coordinate_matches": 100,
+        "direct_generations": 99,
+        "exact_input_reuses": 1,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB/Location.jsonl"
+      },
+      "rgb_depth_by_step": [
+        {
+          "step": 1,
+          "paired_samples": 30,
+          "before": 0.6666666666666666,
+          "after": 0.6666666666666666,
+          "delta": 0.0
+        },
+        {
+          "step": 2,
+          "paired_samples": 38,
+          "before": 0.5263157894736842,
+          "after": 0.5263157894736842,
+          "delta": 0.0
+        },
+        {
+          "step": 3,
+          "paired_samples": 32,
+          "before": 0.3125,
+          "after": 0.3125,
+          "delta": 0.0
+        }
+      ],
+      "rgb_control_mismatch_ids": []
+    },
+    "Placement": {
+      "total": 100,
+      "comparison": "comparisons/R06/Placement.jsonl",
+      "rgb-depth": {
+        "before": {
+          "accuracy": "0.5100",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R04-RGB-D/Placement-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 51,
+          "accuracy_fixed_denominator": 0.51
+        },
+        "after": {
+          "accuracy": "0.5100",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R06-RGB-D/Placement-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 51,
+          "accuracy_fixed_denominator": 0.51
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 84,
+        "exact_coordinate_matches": 92,
+        "direct_generations": 100,
+        "exact_input_reuses": 0,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB-D/Placement.jsonl"
+      },
+      "rgb": {
+        "before": {
+          "accuracy": "0.4900",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R03-RGB/Placement-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 49,
+          "accuracy_fixed_denominator": 0.49
+        },
+        "after": {
+          "accuracy": "0.4900",
+          "evaluated": 100,
+          "total": 100,
+          "file": "predictions/RoboRefer-R06-RGB/Placement-official-score.txt",
+          "valid_outputs": 100,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 49,
+          "accuracy_fixed_denominator": 0.49
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 100,
+        "exact_coordinate_matches": 100,
+        "direct_generations": 100,
+        "exact_input_reuses": 0,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB/Placement.jsonl"
+      },
+      "rgb_depth_by_step": [
+        {
+          "step": 2,
+          "paired_samples": 43,
+          "before": 0.4418604651162791,
+          "after": 0.4418604651162791,
+          "delta": 0.0
+        },
+        {
+          "step": 3,
+          "paired_samples": 28,
+          "before": 0.6071428571428571,
+          "after": 0.6071428571428571,
+          "delta": 0.0
+        },
+        {
+          "step": 4,
+          "paired_samples": 22,
+          "before": 0.45454545454545453,
+          "after": 0.45454545454545453,
+          "delta": 0.0
+        },
+        {
+          "step": 5,
+          "paired_samples": 7,
+          "before": 0.7142857142857143,
+          "after": 0.7142857142857143,
+          "delta": 0.0
+        }
+      ],
+      "rgb_control_mismatch_ids": []
+    },
+    "Unseen": {
+      "total": 77,
+      "comparison": "comparisons/R06/Unseen.jsonl",
+      "rgb-depth": {
+        "before": {
+          "accuracy": "0.4286",
+          "evaluated": 77,
+          "total": 77,
+          "file": "predictions/RoboRefer-R04-RGB-D/Unseen-official-score.txt",
+          "valid_outputs": 77,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 33,
+          "accuracy_fixed_denominator": 0.42857142857142855
+        },
+        "after": {
+          "accuracy": "0.4286",
+          "evaluated": 77,
+          "total": 77,
+          "file": "predictions/RoboRefer-R06-RGB-D/Unseen-official-score.txt",
+          "valid_outputs": 77,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 33,
+          "accuracy_fixed_denominator": 0.42857142857142855
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 67,
+        "exact_coordinate_matches": 71,
+        "direct_generations": 0,
+        "exact_input_reuses": 77,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB-D/Unseen.jsonl"
+      },
+      "rgb": {
+        "before": {
+          "accuracy": "0.3896",
+          "evaluated": 77,
+          "total": 77,
+          "file": "predictions/RoboRefer-R03-RGB/Unseen-official-score.txt",
+          "valid_outputs": 77,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 30,
+          "accuracy_fixed_denominator": 0.38961038961038963
+        },
+        "after": {
+          "accuracy": "0.3896",
+          "evaluated": 77,
+          "total": 77,
+          "file": "predictions/RoboRefer-R06-RGB/Unseen-official-score.txt",
+          "valid_outputs": 77,
+          "parse_errors": 0,
+          "questions_with_mask_hit": 30,
+          "accuracy_fixed_denominator": 0.38961038961038963
+        },
+        "delta_official": "+0.0000",
+        "paired_questions_improved": 0,
+        "paired_questions_declined": 0,
+        "exact_text_matches": 77,
+        "exact_coordinate_matches": 77,
+        "direct_generations": 0,
+        "exact_input_reuses": 77,
+        "adapted_prediction_file": "predictions/RoboRefer-R06-RGB/Unseen.jsonl"
+      },
+      "rgb_depth_by_step": [
+        {
+          "step": 2,
+          "paired_samples": 29,
+          "before": 0.4482758620689655,
+          "after": 0.4482758620689655,
+          "delta": 0.0
+        },
+        {
+          "step": 3,
+          "paired_samples": 25,
+          "before": 0.36,
+          "after": 0.36,
+          "delta": 0.0
+        },
+        {
+          "step": 4,
+          "paired_samples": 17,
+          "before": 0.4117647058823529,
+          "after": 0.4117647058823529,
+          "delta": 0.0
+        },
+        {
+          "step": 5,
+          "paired_samples": 6,
+          "before": 0.6666666666666666,
+          "after": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ],
+      "rgb_control_mismatch_ids": []
+    }
+  }
+}
